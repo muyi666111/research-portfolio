@@ -17,12 +17,23 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="header"><div class="wrap header-inner">
     <a class="wordmark" href="index.html"><img src="mark.svg" width="30" height="30" alt=""><span>Yuanzhang Yang</span></a>
-    <nav aria-label="Main"><a href="index.html#projects">Projects</a><a href="publications.html">Publications</a><a href="experiments.html">Experiments</a><a href="https://github.com/muyi666111">GitHub</a></nav>
+    <nav aria-label="Main">
+      <a href="index.html#projects">Research</a>
+      <a href="index.html#experiments">Experiments</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
   </div></header>
   <main id="main" class="wrap detail">
   <a class="back" href="index.html#projects">All projects</a>
   <div class="detail-heading"><p class="eyebrow">Silicon &amp; silicon nitride</p><h1>Grating couplers</h1><p class="lede">From a straight grating to a focusing design at 1550 nm.</p></div>
-  <article class="research-content"><div class="links"><a href="#designing-a-focusing-and-apodized-silicon-grating-coupler">Silicon design and optimization</a><a href="#silicon-nitride-grating-coupler">SiN parameter scans</a></div>
+  <article class="research-content">
+<section class="contribution">
+  <h2>My Contributions</h2>
+  <p>I moved from a two-dimensional straight grating to three-dimensional straight and focusing designs on SOI. I used apodization to shape the coupling profile and compared simulated transmission across geometries. For the SiN design, I estimated the pitch from phase matching and swept period, fill factor, and incidence angle.</p>
+</section>
+<div class="links"><a href="#designing-a-focusing-and-apodized-silicon-grating-coupler">Silicon design and optimization</a><a href="#silicon-nitride-grating-coupler">SiN parameter scans</a></div>
 <h2 id="designing-a-focusing-and-apodized-silicon-grating-coupler">Designing a focusing and apodized silicon grating coupler</h2>
 <p>I designed a shallow-etched silicon grating to couple 1550 nm light into a 500 nm waveguide. A lower peak and spectral ripple in the 3D straight-grating model motivated a focusing, apodized design.</p>
 <div class="table-wrap"><table><thead><tr><th scope="col">Design and purpose</th><th scope="col">Simulated peak coupling</th><th scope="col">Peak wavelength</th></tr></thead><tbody><tr><td>2D straight grating to establish a starting geometry</td><td>69.2%</td><td>1550 nm</td></tr><tr><td>3D straight grating to test the finite-width device</td><td>40.5%</td><td>About 1560 nm</td></tr><tr><td>3D focusing and apodized grating to recover coupling near the target</td><td>55.5%</td><td>1550 nm</td></tr></tbody></table></div>
@@ -57,7 +68,10 @@ $$</div>
 <figure><a class="figure-link" href="assets/grating_coupler/Angle_spectra_1400_1650.png" aria-label="Original SiN transmission spectra for the incidence angle sweep (full size)"><img loading="lazy" src="assets/grating_coupler/Angle_spectra_1400_1650.png" alt="Original SiN transmission spectra for the incidence angle sweep" width="4260" height="2550"></a><figcaption>Each curve shows the net waveguide transmission spectrum for one parameter setting. Comparing the sampled maxima over 1400–1650 nm led to a period of 1290 nm, a fill factor of 0.50 and an external incidence angle of 20°.</figcaption></figure>
 <h3 id="field-and-spectral-verification">Field and spectral verification</h3>
 <figure><a class="figure-link" href="assets/grating_coupler/sin_archive_field_1550.png" aria-label="Original SiN grating field maps at 1550 nm (full size)"><img loading="lazy" src="assets/grating_coupler/sin_archive_field_1550.png" alt="Original SiN grating field maps at 1550 nm" width="4260" height="2040"></a><figcaption>The archived field figure shows the real out-of-plane electric field and total electric-field magnitude squared at 1550 nm.</figcaption></figure>
-<figure><a class="figure-link" href="assets/grating_coupler/sin_spectrum.png" aria-label="Original SiN grating transmission spectrum (full size)"><img loading="lazy" src="assets/grating_coupler/sin_spectrum.png" alt="Original SiN grating transmission spectrum" width="4260" height="2460"></a><figcaption>In the independent validation run, net waveguide transmission peaks at 41.16% at 1526.67 nm and is 34.61% at the 1550 nm design wavelength.</figcaption></figure></article>
+<figure><a class="figure-link" href="assets/grating_coupler/sin_spectrum.png" aria-label="Original SiN grating transmission spectrum (full size)"><img loading="lazy" src="assets/grating_coupler/sin_spectrum.png" alt="Original SiN grating transmission spectrum" width="4260" height="2460"></a><figcaption>In the independent validation run, net waveguide transmission peaks at 41.16% at 1526.67 nm and is 34.61% at the 1550 nm design wavelength.</figcaption></figure>
+<h2>Project Resources</h2>
+<div class="links"><a href="https://doi.org/10.3390/mi11070666">Silicon grating coupler design reference</a></div>
+</article>
   <nav class="next" aria-label="Project navigation"><a href="index.html#projects">All projects</a><a href="microring.html">Next project <strong>Silicon microring resonator</strong></a></nav>
 </main>
   <footer class="footer"><div class="wrap footer-inner"><p>Yuanzhang Yang <span>·</span> Sun Yat-sen University</p><a href="https://github.com/muyi666111">GitHub</a></div></footer>

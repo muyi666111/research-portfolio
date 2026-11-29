@@ -46,3 +46,351 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
 .experiment-stack{display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem 1rem;padding:.75rem 1rem;background:var(--paper);border:1px solid var(--line);border-radius:10px}
 .experiment-stack strong{color:var(--accent);font-size:.88rem}
 @media(max-width:650px){.experiment-pair{grid-template-columns:1fr}}
+
+
+/* Portfolio overview */
+.portfolio-home {
+  --max: 1160px;
+}
+
+.header nav {
+  flex-wrap: wrap;
+  column-gap: clamp(.85rem, 2.5vw, 1.65rem);
+  row-gap: .35rem;
+}
+
+.academic-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(230px, 33%);
+  gap: clamp(2rem, 6vw, 5rem);
+  padding-block: clamp(2.5rem, 6vw, 5.5rem);
+}
+
+.academic-hero h1 {
+  max-width: none;
+  font-size: clamp(2.7rem, 6.4vw, 5.7rem);
+  margin: .55rem 0 .9rem;
+}
+
+.academic-hero h1 span {
+  display: block;
+  color: var(--accent);
+  font-size: .34em;
+  letter-spacing: .04em;
+  margin-top: .45em;
+}
+
+.academic-role {
+  font-size: clamp(1.08rem, 2vw, 1.35rem);
+  font-weight: 650;
+}
+
+.academic-affiliation {
+  color: var(--muted);
+  margin: .35rem 0 1.05rem;
+}
+
+.academic-hero .lede {
+  max-width: 62ch;
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem;
+  margin-top: 1.3rem;
+}
+
+.hero-links .primary,
+.action {
+  margin: 0;
+  padding: .62rem .9rem;
+  border-radius: 8px;
+  font-size: .94rem;
+  font-weight: 650;
+}
+
+.action {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.action:hover {
+  background: #dcebe7;
+  border-color: #88aaa3;
+}
+
+.portrait-slot {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  max-width: 360px;
+  justify-self: end;
+  aspect-ratio: 4 / 5;
+  border: 1px solid #bccfca;
+  border-radius: var(--radius);
+  background: radial-gradient(ellipse at 40% 26%, #f3f8f6, #dce9e5);
+  overflow: hidden;
+}
+
+.portrait-slot span {
+  color: #487473;
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  font-weight: 300;
+  letter-spacing: -.08em;
+}
+
+.portrait-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.research-interests {
+  margin-top: 1.65rem;
+}
+
+.research-interests h2 {
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+
+.research-interests ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1rem;
+  padding: 0;
+  margin: .5rem 0 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: .92rem;
+}
+
+.portfolio-section {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(1.85rem, 4vw, 3.5rem);
+  scroll-margin-top: 1rem;
+}
+
+.project-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.project-card,
+.project-card:nth-child(n+4) {
+  grid-column: auto;
+}
+
+.project-card .card-art,
+.project-card:nth-child(n+4) .card-art {
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  background: #f7faf9;
+}
+
+.card-art img {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.project-card a:hover img {
+  transform: none;
+}
+
+.portfolio-home .experiment-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.publication-summary {
+  display: grid;
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 3rem);
+}
+
+.publication-summary figure {
+  margin: 0;
+}
+
+.publication-summary img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.publication-summary figcaption {
+  margin-top: .5rem;
+  font-size: .81rem;
+  color: var(--muted);
+}
+
+.publication-summary h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.publication-summary h3 a:hover {
+  text-decoration: underline;
+}
+
+.publication-summary .publication-journal {
+  margin-bottom: .9rem;
+}
+
+.timeline,
+.skill-grid {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.timeline > li {
+  display: grid;
+  grid-template-columns: minmax(155px, 23%) 1fr;
+  gap: .75rem 1.2rem;
+  border-bottom: 1px solid var(--line);
+  padding: 1.05rem 0;
+}
+
+.timeline > li:last-child {
+  border-bottom: 0;
+}
+
+.timeline h3,
+.skill-grid h3,
+.honors-grid h3 {
+  font-size: 1.15rem;
+  line-height: 1.25;
+  margin-bottom: .35rem;
+}
+
+.timeline-date {
+  color: var(--accent);
+  font-weight: 650;
+}
+
+.timeline-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  margin-top: .55rem;
+}
+
+.timeline-links a {
+  font-size: .91rem;
+  font-weight: 650;
+}
+
+.skill-grid,
+.honors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.skill-grid li,
+.honors-grid article {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.skill-grid li {
+  display: flex;
+  align-items: flex-start;
+  gap: .7rem;
+}
+
+.skill-icon {
+  flex: 0 0 1.95rem;
+  text-align: center;
+  background: #e3eeea;
+  border-radius: 6px;
+  color: var(--accent);
+  font-weight: 700;
+  line-height: 1.95rem;
+}
+
+.skill-grid p,
+.honors-grid li,
+.honors-grid p {
+  color: var(--muted);
+  font-size: .94rem;
+}
+
+.honors-grid ul {
+  padding-left: 1.15rem;
+  margin: .55rem 0 0;
+}
+
+.honors-grid li + li,
+.honors-grid p + p {
+  margin-top: .5rem;
+}
+
+.research-content .contribution {
+  max-width: 78ch;
+  padding: .85rem 1rem;
+  border-inline-start: 3px solid #83aaa0;
+  background: var(--surface);
+  margin-bottom: 1.35rem;
+}
+
+.contribution h2 {
+  font-size: 1.35rem;
+  margin: 0 0 .4rem;
+}
+
+.research-content > ul {
+  max-width: 76ch;
+  padding-left: 1.3rem;
+}
+
+.research-content > ul li + li {
+  margin-top: .45rem;
+}
+
+@media (max-width: 950px) {
+  .project-grid, .skill-grid, .honors-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .academic-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.3rem;
+  }
+
+  .portrait-slot {
+    justify-self: start;
+    width: min(54vw, 176px);
+  }
+
+  .project-grid, .skill-grid, .honors-grid, .portfolio-home .experiment-pair,
+  .publication-summary, .timeline > li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .header nav {
+    flex-basis: 100%;
+    column-gap: .63rem;
+  }
+
+  .header nav a {
+    font-size: .84rem;
+  }
+
+  .academic-hero .hero-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    text-align: center;
+  }
+}

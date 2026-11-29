@@ -9,77 +9,255 @@
   <link rel="icon" type="image/svg+xml" href="mark.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body class="">
+<body class="portfolio-home">
   <a class="skip" href="#main">Skip to content</a>
   <header class="header"><div class="wrap header-inner">
     <a class="wordmark" href="index.html"><img src="mark.svg" width="30" height="30" alt=""><span>Yuanzhang Yang</span></a>
-    <nav aria-label="Main"><a href="index.html#projects">Projects</a><a href="publications.html">Publications</a><a href="experiments.html">Experiments</a><a href="https://github.com/muyi666111">GitHub</a></nav>
+    <nav aria-label="Main">
+      <a href="index.html#projects">Research</a>
+      <a href="index.html#experiments">Experiments</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
   </div></header>
   <main id="main" class="wrap">
-<section class="hero">
+<section id="about" class="hero academic-hero" aria-labelledby="about-title">
   <div class="intro">
-    <p class="eyebrow">Research portfolio</p>
-    <h1>Nanophotonic devices &amp; computational optics</h1>
-    <p class="lede">I study how light couples into waveguides, circulates in resonators, and forms interference patterns.</p>
-    <p class="affiliation">Sun Yat-sen University</p>
-    <a class="primary" href="#projects">Browse projects</a>
+    <p class="eyebrow">About Me</p>
+    <h1 id="about-title">Yuanzhang Yang <span lang="zh-Hans">杨远章</span></h1>
+    <p class="academic-role">Undergraduate Researcher</p>
+    <p class="academic-affiliation"><strong>Sun Yat-sen University</strong><br>School of Electronics and Information Technology</p>
+    <p class="lede">I study optoelectronic and photonic devices, combining electromagnetic simulation with experimental characterization. My work spans photonic crystal cavities, integrated photonics, and colloidal quantum-well LEDs. I model and optimize devices, work on photonic layout for tape-out, and measure optical and electrical response.</p>
+    <div class="hero-links">
+      <a class="primary" href="#projects">Research</a>
+      <a class="action" href="#publications">Publications</a>
+      <a class="action" href="assets/Yuanzhang_Yang_CV.pdf" download>Download CV</a>
+      <a class="action" href="https://github.com/muyi666111">GitHub</a>
+    </div>
+    <div class="research-interests">
+      <h2>Research Interests</h2>
+      <ul><li>Photonics</li><li>Nanophotonics</li><li>Photonic Crystals</li><li>Optoelectronic Devices</li><li>Computational Optics</li><li>Micro/Nano Engineering</li></ul>
+    </div>
   </div>
-  <a class="hero-visual" href="grating_couplers.html" aria-label="Explore the silicon grating coupler">
-    <div class="hero-frame"><img src="assets/cover-grating_couplers.webp" alt="Red and blue electric field bands narrow along a silicon grating taper"></div>
-    <div class="hero-caption"><strong>Silicon focusing grating</strong><span>3D FDTD · 1550 nm</span></div>
-  </a>
+  <div class="portrait-slot" aria-hidden="true"><span>YY</span></div>
 </section>
-<section class="project-section" id="projects" aria-labelledby="project-title">
-  <div class="section-heading"><h2 id="project-title">Selected projects</h2></div>
-  <div class="project-grid"><article class="project-card grating_couplers">
-  <a href="grating_couplers.html" aria-label="Grating couplers project">
-    <div class="card-art"><img src="assets/cover-grating_couplers.webp" alt="" loading="lazy"></div>
-    <div class="card-copy"><p>Silicon &amp; silicon nitride</p><h3>Grating couplers</h3><span>From a straight grating to a focusing design at 1550 nm.</span></div>
-  </a>
-</article><article class="project-card microring">
-  <a href="microring.html" aria-label="Silicon microring resonator project">
-    <div class="card-art"><img src="assets/cover-microring.webp" alt="" loading="lazy"></div>
-    <div class="card-copy"><p>Resonators</p><h3>Silicon microring resonator</h3><span>A time-domain view of a pulse coupling into a ring.</span></div>
-  </a>
-</article><article class="project-card directional_coupler">
-  <a href="directional_coupler.html" aria-label="SiN directional coupler project">
-    <div class="card-art"><img src="assets/cover-directional_coupler.webp" alt="" loading="lazy"></div>
-    <div class="card-copy"><p>Waveguide coupling</p><h3>SiN directional coupler</h3><span>How coupling length changes which port carries the light.</span></div>
-  </a>
-</article><article class="project-card photonic_crystals">
-  <a href="photonic_crystals.html" aria-label="Photonic crystals project">
-    <div class="card-art"><img src="assets/cover-photonic_crystals.webp" alt="" loading="lazy"></div>
-    <div class="card-copy"><p>Nanophotonic devices</p><h3>Photonic crystals</h3><span>Defect cavities, interface waveguides, lenses, and beam splitters.</span></div>
-  </a>
-</article><article class="project-card wavefront_simulation">
-  <a href="wavefront_simulation.html" aria-label="Wavefront aberrations project">
-    <div class="card-art"><img src="assets/cover-wavefront_simulation.webp" alt="" loading="lazy"></div>
-    <div class="card-copy"><p>Computational optics</p><h3>Wavefront aberrations</h3><span>Six aberrations, each paired with its interference pattern.</span></div>
-  </a>
-</article></div>
+
+<section class="portfolio-section" id="projects" aria-labelledby="project-title">
+  <div class="section-heading"><h2 id="project-title">Selected Research</h2></div>
+  <div class="project-grid">
+    <article class="project-card">
+      <a href="grating_couplers.html">
+        <div class="card-art"><img src="assets/covers/grating.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+        <div class="card-copy">
+          <p>Silicon &amp; silicon nitride</p>
+          <h3>Grating Couplers</h3>
+          <span>Focusing and apodization for fiber coupling, with a separate SiN design study.</span>
+        </div>
+      </a>
+    </article>
+    <article class="project-card">
+      <a href="microring.html">
+        <div class="card-art"><img src="assets/covers/ring.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+        <div class="card-copy">
+          <p>Independent simulation</p>
+          <h3>Microring Resonator</h3>
+          <span>Silicon ring resonances and the time-domain dynamics of bus-to-ring coupling.</span>
+        </div>
+      </a>
+    </article>
+    <article class="project-card">
+      <a href="directional_coupler.html">
+        <div class="card-art"><img src="assets/covers/directional.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+        <div class="card-copy">
+          <p>SiN component design</p>
+          <h3>Directional Coupler</h3>
+          <span>Mode and FDTD sweeps of two waveguides, from gap selection to power transfer.</span>
+        </div>
+      </a>
+    </article>
+    <article class="project-card">
+      <a href="photonic_crystals.html#cavities">
+        <div class="card-art"><img src="assets/covers/cavity.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+        <div class="card-copy">
+          <p>3D FDTD</p>
+          <h3>Photonic Crystal Cavities</h3>
+          <span>Field confinement in an InP L8 line defect and symmetry-resolved H1/H2 modes.</span>
+        </div>
+      </a>
+    </article>
+    <article class="project-card">
+      <a href="photonic_crystal_valley.html">
+        <div class="card-art"><img src="assets/covers/valley.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+        <div class="card-copy">
+          <p>Literature-based modeling</p>
+          <h3>Valley Photonic Crystal Waveguides</h3>
+          <span>Interface modes along straight, Z-shaped, and Ω-shaped paths.</span>
+        </div>
+      </a>
+    </article>
+    <article class="project-card">
+      <a href="photonic_crystal_fisheye.html">
+        <div class="card-art"><img src="assets/covers/fisheye.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+        <div class="card-copy">
+          <p>Literature-based modeling</p>
+          <h3>Maxwell Fish-Eye Lens</h3>
+          <span>Waveguide crossings that use a graded-index profile to route light to opposite ports.</span>
+        </div>
+      </a>
+    </article>
+    <article class="project-card">
+      <a href="photonic_crystal_beam.html">
+        <div class="card-art"><img src="assets/covers/beam.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+        <div class="card-copy">
+          <p>Reference-model study</p>
+          <h3>Photonic Crystal Beam Steering and Splitting</h3>
+          <span>Beam turning and splitting with a line defect, plus control through input phase.</span>
+        </div>
+      </a>
+    </article>
+    <article class="project-card">
+      <a href="wavefront_simulation.html">
+        <div class="card-art"><img src="assets/covers/wavefront.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+        <div class="card-copy">
+          <p>Independent MATLAB project</p>
+          <h3>Wavefront Aberration Simulation</h3>
+          <span>Zernike phase maps and interferograms for six aberrations in a circular pupil.</span>
+        </div>
+      </a>
+    </article>
+    <article class="project-card">
+      <a href="sin_wdm.html">
+        <div class="card-art"><img src="assets/covers/sin.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+        <div class="card-copy">
+          <p>Ongoing research</p>
+          <h3>Silicon Nitride Photonic Devices and WDM Circuits</h3>
+          <span>C-band component design and simulations for a SiN wavelength-division multiplexing circuit.</span>
+        </div>
+      </a>
+    </article>
+  </div>
 </section>
-<section class="publication-home" aria-labelledby="publication-title">
-  <h2 id="publication-title">Publications</h2>
-  <a class="publication-feature" href="publications.html">
-    <p class="eyebrow">First-author review · Advanced Optical Materials · 2026</p>
-    <h3>Research Progress on Annealing Strategies for High-Performance Quantum Dot Light-Emitting Diodes</h3>
-  </a>
-</section>
-<section class="project-section" id="experiments" aria-labelledby="experiments-title">
-  <div class="section-heading"><h2 id="experiments-title">Experimental research</h2></div>
+
+<section class="portfolio-section" id="experiments" aria-labelledby="experiments-title">
+  <div class="section-heading"><h2 id="experiments-title">Experimental Research</h2></div>
   <div class="experiment-pair">
-    <article class="project-card experiment-card">
+    <article class="project-card">
       <a href="experiments.html#cqw-led">
-        <div class="card-art"><img src="assets/experiments/red-cqw-led.png" alt="" loading="lazy"></div>
-        <div class="card-copy"><h3>Colloidal quantum-well LEDs</h3><span>Device fabrication, electroluminescence, and efficiency.</span></div>
+        <div class="card-art"><img src="assets/covers/led.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+        <div class="card-copy">
+          <p>Device fabrication &amp; testing</p>
+          <h3>Colloidal Quantum-Well LEDs</h3>
+          <span>Inverted red-emitting LEDs studied through electroluminescence, efficiency, and luminance measurements.</span>
+        </div>
       </a>
     </article>
-    <article class="project-card experiment-card">
+    <article class="project-card">
       <a href="experiments.html#nanobeam">
-        <div class="card-art"><img src="assets/experiments/nanobeam-sem.png" alt="" loading="lazy"></div>
-        <div class="card-copy"><h3>Nanobeam photonic crystal laser</h3><span>Electron microscopy and photoluminescence of the same device.</span></div>
+        <div class="card-art"><img src="assets/covers/nanobeam.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+        <div class="card-copy">
+          <p>Cavity design &amp; characterization</p>
+          <h3>III–V Photonic Crystal Nanobeam Laser</h3>
+          <span>Cavity modeling, scanning electron microscopy, and photoluminescence measurements.</span>
+        </div>
       </a>
     </article>
+  </div>
+</section>
+
+<section class="portfolio-section" id="publications" aria-labelledby="publication-title">
+  <div class="section-heading"><h2 id="publication-title">Publications</h2></div>
+  <article class="publication-feature publication-summary">
+    <figure>
+      <a href="publications.html#graphical-abstract"><img src="assets/covers/graphical-abstract.webp" width="960" height="540" alt="Graphical abstract showing four effects of thermal annealing in quantum-dot LED films" loading="lazy" decoding="async"></a>
+      <figcaption>Graphical abstract · Yang et al., <em>Advanced Optical Materials</em> (2026). © 2026 Wiley-VCH GmbH. <a href="https://doi.org/10.1002/adom.71559">Source</a></figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow">First-author review</p>
+      <h3><a href="publications.html">Research Progress on Annealing Strategies for High-Performance Quantum Dot Light-Emitting Diodes</a></h3>
+      <p class="publication-authors"><strong>Yuanzhang Yang</strong>, Yubu Zhou, Yi Dai, Wei Cai, Baiquan Liu</p>
+      <p class="publication-journal"><em>Advanced Optical Materials</em>, 2026 · 14(32), e71559</p>
+      <p>I synthesized research on Cd-based and InP-based QLEDs, compared how annealing affects different device layers, and proposed a layer-specific annealing strategy.</p>
+      <div class="timeline-links"><a href="publications.html">Publication overview</a> <a href="https://doi.org/10.1002/adom.71559">Publisher article · DOI 10.1002/adom.71559</a></div>
+    </div>
+  </article>
+</section>
+
+<section class="portfolio-section" id="experience" aria-labelledby="experience-title">
+  <div class="section-heading"><h2 id="experience-title">Research Experience</h2></div>
+  <ol class="timeline">
+    <li>
+      <p class="timeline-date">Sep 2026 – Present</p>
+      <div><h3>SiN WDM PIC Design and Tape-out</h3><p>Undergraduate research with Prof. Ruijun Wang at Sun Yat-sen University. I modeled C-band waveguides, directional couplers, and grating couplers. Layout design and tape-out work are ongoing.</p>
+      <div class="timeline-links"><a href="sin_wdm.html">SiN WDM project</a></div></div>
+    </li>
+    <li>
+      <p class="timeline-date">Mar 2026 – Present</p>
+      <div><h3>Silicon Photonic Device Design</h3><p>Independent project. I designed and simulated focusing-apodized grating couplers and modeled spectral and time-domain response in a silicon microring.</p>
+      <div class="timeline-links"><a href="grating_couplers.html">Grating couplers</a> <a href="microring.html">Microring resonator</a></div></div>
+    </li>
+    <li>
+      <p class="timeline-date">Feb – Aug 2026</p>
+      <div><h3>SOI/III–V Integrated Laser Research</h3><p>Undergraduate research with Prof. Yu Han at Sun Yat-sen University. I reproduced a photonic crystal cavity model, explored nanobeam designs, and worked on SEM imaging and PL measurements.</p>
+      <div class="timeline-links"><a href="photonic_crystal_cavity.html">InP cavity</a> <a href="experiments.html#nanobeam">Nanobeam characterization</a></div></div>
+    </li>
+    <li>
+      <p class="timeline-date">Jul 2025</p>
+      <div><h3>MATLAB Wavefront-Sensing Simulation</h3><p>Independent project. I modeled six aberration modes with Zernike polynomials and animated their phase maps and interferograms.</p>
+      <div class="timeline-links"><a href="wavefront_simulation.html">Wavefront simulation</a></div></div>
+    </li>
+    <li>
+      <p class="timeline-date">Mar – Sep 2025</p>
+      <div><h3>Colloidal Quantum-Well LED Performance Enhancement</h3><p>Undergraduate research with Prof. Baiquan Liu at Sun Yat-sen University. I fabricated inverted LEDs, ran optoelectronic tests, and analyzed the measured response.</p>
+      <div class="timeline-links"><a href="experiments.html#cqw-led">CQW LED experiments</a></div></div>
+    </li>
+  </ol>
+</section>
+
+<section class="portfolio-section" id="skills" aria-labelledby="skills-title">
+  <div class="section-heading"><h2 id="skills-title">Technical Skills</h2></div>
+  <ul class="skill-grid">
+    <li><span class="skill-icon" aria-hidden="true">∿</span><div><h3>Electromagnetic Simulation</h3><p>Ansys Lumerical FDTD and MODE for resonances, guided modes, and coupling.</p></div></li>
+    <li><span class="skill-icon" aria-hidden="true">◎</span><div><h3>Computational Optics</h3><p>Zernike wavefront modeling, interference, and field visualization.</p></div></li>
+    <li><span class="skill-icon" aria-hidden="true">⌘</span><div><h3>Programming and Data Analysis</h3><p>Python and MATLAB for parameter sweeps, analysis, and visualization. Also C++ and Origin.</p></div></li>
+    <li><span class="skill-icon" aria-hidden="true">▦</span><div><h3>Photonic Layout Design</h3><p>GDSFactory and KLayout for photonic component layouts.</p></div></li>
+    <li><span class="skill-icon" aria-hidden="true">▱</span><div><h3>Device Fabrication</h3><p>Spin-coating, thermal evaporation, photolithography, and dry etching.</p></div></li>
+    <li><span class="skill-icon" aria-hidden="true">◉</span><div><h3>Experimental Characterization</h3><p>SEM, PL and EL spectroscopy, EQE and luminance measurements, and PIC testing.</p></div></li>
+    <li><span class="skill-icon" aria-hidden="true">≡</span><div><h3>Scientific Writing</h3><p>First-author literature review, technical reports, and simulation documentation.</p></div></li>
+  </ul>
+</section>
+
+<section class="portfolio-section" id="honors" aria-labelledby="honors-title">
+  <div class="section-heading"><h2 id="honors-title">Honors &amp; Leadership</h2></div>
+  <div class="honors-grid">
+    <article>
+      <h3>Academic Honors and Scholarships</h3>
+      <ul>
+        <li>Cao Hengsheng Scholarship, Sun Yat-sen University (2026)</li>
+        <li>First-Class Outstanding Student Scholarship, Sun Yat-sen University (2026)</li>
+        <li>Specialized Scholarship, Sun Yat-sen University (2025)</li>
+        <li>National Innovation Base Class for Integrated Circuit, Sun Yat-sen University</li>
+      </ul>
+    </article>
+    <article>
+      <h3>Research Competitions</h3>
+      <ul><li>Second Prize, Guangdong Integrated Circuit Innovation Competition (2026). Team leader.</li></ul>
+    </article>
+    <article>
+      <h3>Leadership and Activities</h3>
+      <p><strong>Vice President, Sun Yat-sen University Music Troupe</strong><br>Sep 2023 – Sep 2024</p>
+      <p>Led a 150-member troupe and coordinated teams for university performances.</p>
+    </article>
+  </div>
+</section>
+
+<section class="portfolio-section" id="contact" aria-labelledby="contact-title">
+  <div class="section-heading"><h2 id="contact-title">Contact</h2></div>
+  <p>Sun Yat-sen University · Guangzhou, China</p>
+  <div class="hero-links">
+    <a class="action" href="mailto:yangyzh65@mail2.sysu.edu.cn">yangyzh65@mail2.sysu.edu.cn</a>
+    <a class="action" href="https://github.com/muyi666111">GitHub</a>
+    <a class="action" href="assets/Yuanzhang_Yang_CV.pdf" download>Download CV</a>
   </div>
 </section>
 </main>

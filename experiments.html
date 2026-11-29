@@ -13,15 +13,23 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="header"><div class="wrap header-inner">
     <a class="wordmark" href="index.html"><img src="mark.svg" width="30" height="30" alt=""><span>Yuanzhang Yang</span></a>
-    <nav aria-label="Main"><a href="index.html#projects">Projects</a><a href="publications.html">Publications</a><a href="experiments.html">Experiments</a><a href="https://github.com/muyi666111">GitHub</a></nav>
+    <nav aria-label="Main">
+      <a href="index.html#projects">Research</a>
+      <a href="index.html#experiments">Experiments</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
   </div></header>
   <main id="main" class="wrap detail">
   <a class="back" href="index.html#experiments">Portfolio overview</a>
   <div class="detail-heading"><h1>Experimental research</h1></div>
   <article class="research-content experiment-content">
   <section id="cqw-led" aria-labelledby="cqw-title">
-    <h2 id="cqw-title">Colloidal quantum-well LEDs</h2>
-    <p>I fabricated inverted LEDs with a colloidal quantum-well emitter and measured their electrical and optical response. A later red-emitting batch reached a peak external quantum efficiency (EQE) of <strong>8.61%</strong> and a maximum luminance of <strong>15,930 cd/m²</strong>.</p>
+    <h2 id="cqw-title">Colloidal Quantum-Well LEDs</h2>
+    <p class="eyebrow">Undergraduate lab research · March – September 2025</p>
+    <h3>My Contributions</h3>
+    <p>I fabricated inverted CdSe–CdZnS colloidal quantum-well LEDs, measured their electrical and optical response, and analyzed the data under the supervision of Prof. Baiquan Liu. A later red-emitting batch reached a peak external quantum efficiency (EQE) of <strong>8.613%</strong> and a maximum luminance of <strong>15,930 cd/m²</strong>.</p>
 
     <div class="experiment-pair">
       <figure>
@@ -42,7 +50,8 @@
     <p class="experiment-stack" aria-label="Device layers from substrate to top contact"><strong>Inverted stack</strong><span>ITO / ZnO / CQW / CBP / MoO₃ / Al</span></p>
     <p>I spin-coated the ZnO and quantum-well layers, annealed the ZnO before coating the emitter, and thermally evaporated CBP, MoO₃, and the Al contact.</p>
 
-    <h3>Electrical and optical measurements</h3>
+    <p>External AFM characterization of the CQW film found a continuous film with an RMS roughness of 2.53 nm.</p>
+    <h3>Electrical and Optical Measurements</h3>
     <div class="experiment-pair">
       <figure>
         <a class="figure-link" href="assets/experiments/cqw-led-voltage-sweep.png" aria-label="Open full-size EQE and luminance curves">
@@ -57,11 +66,18 @@
         <figcaption><strong>Electroluminescence at 6 V.</strong> The spectrum has one dominant red emission band.</figcaption>
       </figure>
     </div>
+    <div class="links"><a href="https://doi.org/10.1021/acsnano.2c02967">CQW LED stack illustration reference (Hu et al.)</a></div>
   </section>
 
   <section id="nanobeam" aria-labelledby="nanobeam-title">
-    <h2 id="nanobeam-title">Nanobeam photonic crystal laser</h2>
-    <p>I used scanning electron microscopy (SEM) to image the nanobeam and characterized the same device by photoluminescence (PL). The spectrum shows a dominant emission peak at <strong>1457.09 nm</strong>.</p>
+    <h2 id="nanobeam-title">III–V Photonic Crystal Nanobeam Laser</h2>
+    <p class="eyebrow">Undergraduate lab research · February – August 2026</p>
+    <h3>My Contributions</h3>
+    <p>In the SOI/III–V integrated laser project supervised by Prof. Yu Han, I reproduced an InP/InGaAs photonic crystal cavity in FDTD, explored nanobeam geometries for smaller mode volume, and worked on scanning electron microscopy (SEM) and photoluminescence (PL) measurements.</p>
+    <h3>Cavity Modeling</h3>
+    <p>The reproduced cavity model gave a simulated quality factor of approximately 13,190 and an optical confinement factor of 2.65%. The <a href="photonic_crystal_cavity.html">InP L8 study</a> shows an example of simulated field confinement in a line-defect cavity.</p>
+    <h3>SEM and Photoluminescence</h3>
+    <p>The SEM image and PL spectrum below are from the same nanobeam. The plotted trace shows a dominant emission peak at <strong>1457.09 nm</strong>. My CV separately reports a PL observation near 1550 nm from the broader project. The spectrum shown here provides evidence of emission. Lasing would require additional measurements.</p>
 
     <div class="experiment-pair">
       <figure>
@@ -74,9 +90,10 @@
         <a class="figure-link" href="assets/experiments/nanobeam-pl.png" aria-label="Open full-size nanobeam photoluminescence spectrum">
           <img src="assets/experiments/nanobeam-pl.png" width="521" height="395" alt="Measured photoluminescence spectrum with a dominant peak at 1457.09 nanometers" loading="lazy">
         </a>
-        <figcaption><strong>Photoluminescence.</strong> A narrow peak at 1457.09 nm rises above the surrounding emission.</figcaption>
+        <figcaption><strong>Photoluminescence.</strong> The original plot label is preserved. The 1457.09 nm peak is interpreted here as a PL observation.</figcaption>
       </figure>
     </div>
+    <div class="links"><a href="https://doi.org/10.1038/s41467-018-02999-2">Nanobeam illustration reference (Jagsch et al., GaN platform)</a></div>
   </section>
 </article>
 

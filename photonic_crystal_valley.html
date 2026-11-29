@@ -13,14 +13,29 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="header"><div class="wrap header-inner">
     <a class="wordmark" href="index.html"><img src="mark.svg" width="30" height="30" alt=""><span>Yuanzhang Yang</span></a>
-    <nav aria-label="Main"><a href="index.html#projects">Projects</a><a href="publications.html">Publications</a><a href="experiments.html">Experiments</a><a href="https://github.com/muyi666111">GitHub</a></nav>
+    <nav aria-label="Main">
+      <a href="index.html#projects">Research</a>
+      <a href="index.html#experiments">Experiments</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
   </div></header>
   <main id="main" class="wrap detail">
   <a class="back" href="photonic_crystals.html">Photonic crystals</a>
   <div class="detail-heading"><p class="eyebrow">Dispersion &amp; FDTD</p><h1>Valley photonic crystal waveguide</h1><p class="lede">I modeled two honeycomb air-hole lattices with swapped hole diameters on a 220 nm silicon layer. Joining the two domains along their large holes forms an interface that guides light.</p></div>
-  <article class="research-content"><figure><a href="assets/photonic_crystal/valley/valley_synchronized.gif" aria-label="Synchronized simulated pulses along straight, Z-shaped, and omega-shaped interfaces (open GIF)"><img class="motion" src="assets/photonic_crystal/valley/valley_synchronized.gif" alt="Synchronized simulated pulses along straight, Z-shaped, and omega-shaped interfaces" width="768" height="312"></a><figcaption>Three 2D FDTD runs share a time axis and color scale. Color shows the one-cycle mean square of the transverse electric field as the pulses follow the domain walls. <a href="assets/photonic_crystal/valley/valley_synchronized.gif">Open GIF</a>.</figcaption></figure>
+  <article class="research-content">
+<section class="contribution">
+  <h2>My Contributions</h2>
+  <p>I reconstructed the valley-interface geometries from He et al., compared synchronized 2D FDTD models of three paths, and checked the straight interface in a 3D slab model. The transmission values below come from these simulations.</p>
+</section>
+<figure><a href="assets/photonic_crystal/valley/valley_synchronized.gif" aria-label="Synchronized simulated pulses along straight, Z-shaped, and omega-shaped interfaces (open GIF)"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/photonic_crystal/valley/valley_synchronized_poster.png"><img class="motion" loading="lazy" decoding="async" src="assets/photonic_crystal/valley/valley_synchronized.gif" alt="Synchronized simulated pulses along straight, Z-shaped, and omega-shaped interfaces" width="768" height="312"></picture></a><figcaption>Three 2D FDTD runs share a time axis and color scale. Color shows the one-cycle mean square of the transverse electric field as the pulses follow the domain walls. <a href="assets/photonic_crystal/valley/valley_synchronized.gif">Open GIF</a>.</figcaption></figure>
 <p>At 1430 nm, the 2D model gives relative through powers of 71.5%, 71.2%, and 63.4% for the straight, Z-shaped, and Ω-shaped paths. A finite-time 3D check for the straight slab gives about 32%.</p>
 <figure><a class="figure-link" href="assets/photonic_crystal/valley/straight_3d_field.png" aria-label="Three-dimensional field cross sections for the straight slab interface (full size)"><img loading="lazy" src="assets/photonic_crystal/valley/straight_3d_field.png" alt="Three-dimensional field cross sections for the straight slab interface" width="3626" height="1365"></a><figcaption>The straight-interface slab calculation resolves the field in the plane of the membrane and through its thickness.</figcaption></figure>
+<figure>
+  <a class="figure-link" href="assets/photonic_crystal/valley/valley_spectra.png"><img src="assets/photonic_crystal/valley/valley_spectra.png" width="3694" height="1399" alt="Simulated transmission spectra for three interface paths" loading="lazy" decoding="async"></a>
+  <figcaption>The 2D transmission spectra compare the straight and bent valley interfaces across wavelength.</figcaption>
+</figure>
 <div class="links"><a href="https://doi.org/10.1038/s41467-019-08881-z">Reference design by He et al.</a></div></article>
   <nav class="next" aria-label="Project navigation"><a href="photonic_crystals.html">Photonic crystals</a><a href="photonic_crystal_fisheye.html">Next project <strong>Maxwell fish-eye lens</strong></a></nav>
 </main>
