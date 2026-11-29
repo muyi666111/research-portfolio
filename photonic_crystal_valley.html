@@ -23,8 +23,15 @@
   </div></header>
   <main id="main" class="wrap detail">
   <a class="back" href="photonic_crystals.html">Photonic crystals</a>
-  <div class="detail-heading"><p class="eyebrow">Dispersion &amp; FDTD</p><h1>Valley photonic crystal waveguide</h1><p class="lede">I modeled two honeycomb air-hole lattices with swapped hole diameters on a 220 nm silicon layer. Joining the two domains along their large holes forms an interface that guides light.</p></div>
+  <div class="detail-heading"><p class="eyebrow">Literature reproduction · Dispersion &amp; FDTD</p><h1>Valley photonic crystal waveguide</h1><p class="lede">I modeled two honeycomb air-hole lattices with swapped hole diameters on a 220 nm silicon layer. Joining the two domains along their large holes forms an interface that guides light.</p></div>
   <article class="research-content">
+<section class="project-provenance" id="sources" aria-labelledby="source-title">
+  <h2 id="source-title">Original Design</h2>
+  <p>The straight, Z-shaped, and Ω-shaped interfaces follow the geometry in Figure 2 of He et al. The animation, field maps, and transmission values shown here come from my Lumerical reproduction. The three-path comparison uses a 2D effective-index approximation, with a separate 3D simulation for the straight interface.</p>
+  <ul>
+    <li><a href="https://doi.org/10.1038/s41467-019-08881-z">He et al., A silicon-on-insulator slab for topological valley transport, Nature Communications 10, 872 (2019)</a></li>
+  </ul>
+</section>
 <section class="contribution">
   <h2>My Contributions</h2>
   <p>I reconstructed the valley-interface geometries from He et al., compared synchronized 2D FDTD models of three paths, and checked the straight interface in a 3D slab model. The transmission values below come from these simulations.</p>
@@ -36,7 +43,7 @@
   <a class="figure-link" href="assets/photonic_crystal/valley/valley_spectra.png"><img src="assets/photonic_crystal/valley/valley_spectra.png" width="3694" height="1399" alt="Simulated transmission spectra for three interface paths" loading="lazy" decoding="async"></a>
   <figcaption>The 2D transmission spectra compare the straight and bent valley interfaces across wavelength.</figcaption>
 </figure>
-<div class="links"><a href="https://doi.org/10.1038/s41467-019-08881-z">Reference design by He et al.</a></div></article>
+</article>
   <nav class="next" aria-label="Project navigation"><a href="photonic_crystals.html">Photonic crystals</a><a href="photonic_crystal_fisheye.html">Next project <strong>Maxwell fish-eye lens</strong></a></nav>
 </main>
   <footer class="footer"><div class="wrap footer-inner"><p>Yuanzhang Yang <span>·</span> Sun Yat-sen University</p><a href="https://github.com/muyi666111">GitHub</a></div></footer>
