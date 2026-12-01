@@ -321,7 +321,8 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
   margin-bottom: 1.35rem;
 }
 
-.contribution h2 {
+.contribution h2,
+.contribution h3 {
   font-size: 1.35rem;
   margin: 0 0 .4rem;
 }
@@ -401,4 +402,22 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
 
 .project-provenance li + li {
   margin-top: .3rem;
+}
+
+.wdm-study {
+  margin-top: 2.75rem;
+  scroll-margin-top: 1rem;
+}
+
+.wdm-study > h2 {
+  margin-top: .55rem;
+}
+
+.research-content .wdm-transient {
+  max-width: 480px;
+}
+
+.wdm-transient video {
+  aspect-ratio: 1496 / 2002;
+  background: #0c1221;
 }

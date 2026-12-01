@@ -1,0 +1,4 @@
+coupler,paper_gap_nm,final_gap_nm,target_cross_power,simulated_cross_power,monitor_wavelength_nm,source_run
+Design 1 Bus-Ring,295,364,0.08,0.08284289148320283,1550.0,final_br_364_fine
+Design 2 Bus-Ring,205,269,0.32,0.3208012149394047,1550.0,final_br_269
+Design 2 Ring-Ring,340,415,0.04,0.03752307544459606,1550.0,final_rr_415
