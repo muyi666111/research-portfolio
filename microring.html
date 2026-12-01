@@ -23,47 +23,43 @@
   </div></header>
   <main id="main" class="wrap detail">
   <a class="back" href="index.html#projects">All projects</a>
-  <div class="detail-heading"><p class="eyebrow">Resonators</p><h1>Silicon Microrings and WDM</h1><p class="lede">I used varFDTD to study a single silicon microring and to reproduce a four-channel wavelength-division multiplexing (WDM) filter.</p>
-    <div class="links"><a href="#wdm-demultiplexer">Four-wavelength field maps</a><a href="#single-ring">Single-ring study</a></div>
+  <div class="detail-heading"><p class="eyebrow">Resonators</p><h1>Silicon Microrings and WDM</h1>
+    <div class="links"><a href="#single-ring">Single-ring study</a><a href="#wdm-demultiplexer">Four-channel WDM</a></div>
   </div>
+  <article class="research-content single-ring-study" id="single-ring" aria-labelledby="single-ring-title">
+<h2 id="single-ring-title">Single Silicon Microring</h2>
+<p>I modeled a 10 µm-radius silicon ring with a 190 nm bus gap and extracted its resonance metrics in Lumerical.</p>
+<figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/microring/time_preview.png"><img class="motion" loading="lazy" decoding="async" src="assets/microring/time_domain.gif" alt="Simulated pulse coupling in a silicon microring" width="620" height="650"></picture><figcaption>Pulse coupling from the bus into the ring. Red and blue show signed H<sub>z</sub> on a nonlinear scale.</figcaption></figure>
+<div class="links"><a href="assets/microring/time_preview.png">Still frame</a></div>
+<p>Simulated Q ≈ 3.1 × 10⁴, extinction ratio 9.7 dB, and free spectral range 12.1 nm.</p>
+<figure><a class="figure-link" href="assets/microring/resonance.png" aria-label="Resonant field and through-port spectrum (full size)"><img loading="lazy" src="assets/microring/resonance.png" alt="Resonant field and through-port spectrum" width="2880" height="1360"></a><figcaption>Through-port transmission reaches 10.2% at 1566.76 nm.</figcaption></figure>
+<div class="links"><a href="https://doi.org/10.3389/fphy.2022.929033">Ring-and-bus schematic reference (porous-silicon device)</a></div>
+</article>
+
   <article class="research-content wdm-study" id="wdm-demultiplexer" aria-labelledby="wdm-title">
     <p class="eyebrow">Literature reproduction · 220 nm silicon-on-insulator</p>
-    <h2 id="wdm-title">Four-Channel Silicon Microring WDM Demultiplexer</h2>
+    <h2 id="wdm-title">Four-Channel Microring Demultiplexer</h2>
     <figure class="wdm-field-feature">
       <a class="figure-link wdm-field-grid" href="assets/microring/wdm/four-wavelength-fields.png" aria-label="Open the full-resolution four-wavelength electric-field figure">
-        <img src="assets/microring/wdm/drop-1-field.webp" width="1600" height="616" alt="Electric-field intensity at 1546.314 nm. Drop 1 is the brightest drop output." decoding="async">
-        <img src="assets/microring/wdm/drop-2-field.webp" width="1600" height="616" alt="Electric-field intensity at 1548.733 nm. Drop 2 is the brightest drop output." decoding="async">
-        <img src="assets/microring/wdm/drop-3-field.webp" width="1600" height="616" alt="Electric-field intensity at 1551.082 nm. Drop 3 is the brightest drop output." decoding="async">
-        <img src="assets/microring/wdm/drop-4-field.webp" width="1600" height="616" alt="Electric-field intensity at 1553.537 nm. Drop 4 is the brightest drop output." decoding="async">
+        <img src="assets/microring/wdm/drop-1-field.webp" width="1600" height="616" alt="Electric-field intensity at 1546.314 nm. Drop 1 is the brightest drop output." loading="lazy" decoding="async">
+        <img src="assets/microring/wdm/drop-2-field.webp" width="1600" height="616" alt="Electric-field intensity at 1548.733 nm. Drop 2 is the brightest drop output." loading="lazy" decoding="async">
+        <img src="assets/microring/wdm/drop-3-field.webp" width="1600" height="616" alt="Electric-field intensity at 1551.082 nm. Drop 3 is the brightest drop output." loading="lazy" decoding="async">
+        <img src="assets/microring/wdm/drop-4-field.webp" width="1600" height="616" alt="Electric-field intensity at 1553.537 nm. Drop 4 is the brightest drop output." loading="lazy" decoding="async">
       </a>
-      <figcaption><strong>Wavelength-selective routing in the eight-ring filter.</strong> At 1546.314, 1548.733, 1551.082, and 1553.537 nm, the brightest drop output moves from Drop 1 to Drop 4. The steady-state varFDTD maps show |E|² in dB relative to a shared maximum. The maps use the earlier simulation mesh. The spectra and performance metrics below use the refined mesh. <a href="assets/microring/wdm/four-wavelength-fields.png">Full-resolution figure</a></figcaption>
+      <figcaption><strong>Each wavelength lights up its matching drop port.</strong> Steady-state |E|² on a shared dB scale. Field maps use the earlier mesh. Spectra and metrics use the refined mesh. <a href="assets/microring/wdm/four-wavelength-fields.png">Full-resolution figure</a></figcaption>
     </figure>
-    <p>I reproduced two four-channel filters that route light from a shared bus to four wavelength-selective drop ports. The first-order design (4×1) uses one add–drop resonator per channel. The second-order design (4×2) uses two directly coupled resonators per channel to widen and flatten the passband.</p>
+    <p>I modeled one ring per channel (4×1) and two directly coupled rings per channel (4×2). The dual-ring design passed 96.7–97.5% of input power to each selected drop port at its center wavelength.</p>
     <section class="project-provenance" aria-labelledby="wdm-source">
       <h3 id="wdm-source">Original Design</h3>
-      <p>The reproduction follows the topology in Figure 1 and compares the passive response against Figure 2 of De Heyn et al. The plots, layout drawings, and transient visualization below come from my simulations.</p>
       <ul>
-        <li><a href="https://doi.org/10.1109/JLT.2013.2273391">Peter De Heyn et al., Fabrication-Tolerant Four-Channel Wavelength-Division-Multiplexing Filter Based on Collectively Tuned Si Microrings, <em>Journal of Lightwave Technology</em> 31(16), 2785–2792 (2013)</a></li>
+        <li><a href="https://doi.org/10.1109/JLT.2013.2273391">De Heyn et al., <em>Journal of Lightwave Technology</em> 31(16), 2785–2792 (2013), Figs. 1–2</a></li>
         <li><a href="https://www.photonics.intec.ugent.be/publications/publications.asp?ID=3204">Ghent University publication record</a></li>
       </ul>
     </section>
-  <figure>
-    <a class="figure-link" href="assets/microring/wdm/routing-overview.svg"><img src="assets/microring/wdm/routing-overview.svg" width="952" height="606" alt="Four pairs of color-coded microrings, simulated transmission spectra, and a port-power matrix at the four channel centers" loading="lazy" decoding="async"></a>
-    <figcaption>Eight-ring device from the reproduced design. The layout, spectra, and port-power matrix correspond to the same refined varFDTD model.</figcaption>
-  </figure>
-
-    <h3>Modeling and Calibration</h3>
-    <p>I solved the fundamental TE mode of a 450 × 220 nm silicon waveguide with full-vector FDE, then used local coupling sweeps to choose bus-to-ring and ring-to-ring gaps. I used Lumerical MODE to run full-device varFDTD simulations of the four-ring and eight-ring layouts and extracted the through- and drop-port responses. The final layouts use a 6.55 µm bend radius. Each of the two straight sections increases by 60.5 nm from one channel to the next.</p>
-  <figure>
-    <a class="figure-link" href="assets/microring/wdm/device-layouts.svg"><img src="assets/microring/wdm/device-layouts.svg" width="685" height="527" alt="Four-channel layouts with one racetrack per drop channel and with two directly coupled racetracks per drop channel" loading="lazy" decoding="async"></a>
-    <figcaption>Modeled 4×1 and 4×2 layouts. Each channel taps the shared input bus and has its own drop waveguide.</figcaption>
-  </figure>
-
     <h3>Simulated Filter Performance</h3>
-    <p>The dual-ring design widened the mean 3 dB bandwidth by 2.77× and improved worst-case adjacent drop-port crosstalk by 2.74 dB. At their respective passband centers, the four dual-ring channels routed 96.7–97.5% of input power to the target drop port.</p>
   <figure>
     <a class="figure-link" href="assets/microring/wdm/transmission-spectra.svg"><img src="assets/microring/wdm/transmission-spectra.svg" width="757" height="438" alt="Simulated through and four drop-port spectra comparing single-ring and dual-ring channels" loading="lazy" decoding="async"></a>
-    <figcaption>Full-device spectra at the original simulated wavelengths. Transmission is normalized to input power.</figcaption>
+    <figcaption>Through- and drop-port spectra normalized to input power.</figcaption>
   </figure>
     <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable comparison of simulated WDM performance">
       <table>
@@ -76,9 +72,8 @@
         </tbody>
       </table>
     </div>
-    <p class="group-caption">Crosstalk is the ratio of adjacent drop-port power to target drop-port power at the same wavelength.</p>
-    <h3>Comparison with the Published Results</h3>
-    <p>For channel 1, my simulations gave 3 dB bandwidths of 0.372 nm for the single-ring design and 1.092 nm for the dual-ring design. The paper reports 0.37 nm and 1.18 nm, respectively. The second single-ring channel had a through-port minimum of −20.02 dB in my model, about 6.4 dB shallower than the value estimated from the published trace. This study covers ideal-geometry passive simulations. Fabrication variation and collective thermal tuning remain outside its scope.</p>
+    <h3>Paper Comparison</h3>
+    <p>Channel 1 bandwidths were 0.372 and 1.092 nm, compared with 0.37 and 1.18 nm in the paper. The channel 2 single-ring through notch was −20.02 dB, about 6.4 dB shallower than estimated from the published trace. The simulations use ideal passive geometries.</p>
 
     <h3>Pulse Transfer Between Two Rings</h3>
     <figure class="wdm-transient">
@@ -86,10 +81,24 @@
         <source src="assets/microring/wdm/double-ring-coupling.mp4" type="video/mp4">
         <a href="assets/microring/wdm/double-ring-coupling.mp4">Download the coupling animation</a>
       </video>
-      <figcaption>A 1546.397 nm pulse couples from the bus into the upper ring, then into the lower ring and the drop waveguide. The animation comes from a separate transient run of a single dual-ring channel.</figcaption>
+      <figcaption>1546.397 nm pulse in one dual-ring channel, from the bus through both rings to the drop port.</figcaption>
     </figure>
 
-    <h3>Project Resources</h3>
+    <details class="wdm-model">
+      <summary>Model and layouts</summary>
+      <p>I solved the TE₀ mode of a 450 × 220 nm Si waveguide, swept the coupling gaps, and simulated both layouts in Lumerical MODE. The bend radius is 6.55 µm. Each straight segment grows by 60.5 nm per channel.</p>
+      <figure>
+    <a class="figure-link" href="assets/microring/wdm/routing-overview.svg"><img src="assets/microring/wdm/routing-overview.svg" width="952" height="606" alt="Four pairs of color-coded microrings, simulated transmission spectra, and a port-power matrix at the four channel centers" loading="lazy" decoding="async"></a>
+    <figcaption>Refined eight-ring model, transmission spectra, and power at each drop port.</figcaption>
+  </figure>
+
+  <figure>
+    <a class="figure-link" href="assets/microring/wdm/device-layouts.svg"><img src="assets/microring/wdm/device-layouts.svg" width="685" height="527" alt="Four-channel layouts with one racetrack per drop channel and with two directly coupled racetracks per drop channel" loading="lazy" decoding="async"></a>
+    <figcaption>4×1 and 4×2 layouts with a shared input bus.</figcaption>
+  </figure>
+    </details>
+
+    <h3>Data and Scripts</h3>
     <div class="links">
       <a href="assets/microring/wdm/te0-mode.svg">TE₀ mode profile</a>
       <a href="assets/microring/wdm/channel-performance.csv" download>Per-channel performance CSV</a>
@@ -101,22 +110,6 @@
       <a href="assets/microring/wdm/wdm_2_notch_fine.lsf" download>4×2 Lumerical script</a>
     </div>
   </article>
-
-  <article class="research-content single-ring-study" id="single-ring" aria-labelledby="single-ring-title">
-<h2 id="single-ring-title">Single Silicon Microring</h2>
-<p>I modeled a 10 µm-radius silicon ring next to a straight waveguide, across a 190 nm gap.</p>
-<section class="contribution">
-  <h3>My Contributions</h3>
-  <p>In this independent project, I modeled the bus-to-ring coupling in Lumerical, extracted resonance metrics from the through-port spectrum, and generated the time-domain field visualization.</p>
-</section>
-<figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/microring/time_preview.png"><img class="motion" loading="lazy" decoding="async" src="assets/microring/time_domain.gif" alt="Simulated pulse coupling in a silicon microring" width="620" height="650"></picture><figcaption>The pulse enters from the lower left and splits between the straight guide and ring. Red and blue show signed H_z on a shared nonlinear scale.</figcaption></figure>
-<div class="links"><a href="assets/microring/time_preview.png">Still frame</a></div>
-<h3>Key Results</h3>
-<p>The simulated resonance has a quality factor of approximately 3.1 × 10⁴, an extinction ratio of 9.7 dB, and a free spectral range of 12.1 nm.</p>
-<figure><a class="figure-link" href="assets/microring/resonance.png" aria-label="Resonant field and through-port spectrum (full size)"><img loading="lazy" src="assets/microring/resonance.png" alt="Resonant field and through-port spectrum" width="2880" height="1360"></a><figcaption>Through-port transmission drops to 10.2% at 1566.76 nm. The field map at that wavelength shows confinement along the ring.</figcaption></figure>
-<h3>Project Resources</h3>
-<div class="links"><a href="https://doi.org/10.3389/fphy.2022.929033">Ring-and-bus schematic reference (porous-silicon device)</a></div>
-</article>
   <nav class="next" aria-label="Project navigation"><a href="index.html#projects">All projects</a><a href="directional_coupler.html">Next project <strong>SiN directional coupler</strong></a></nav>
 </main>
   <footer class="footer"><div class="wrap footer-inner"><p>Yuanzhang Yang <span>·</span> Sun Yat-sen University</p><a href="https://github.com/muyi666111">GitHub</a></div></footer>

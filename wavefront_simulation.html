@@ -27,23 +27,23 @@
   </div></header>
   <main id="main" class="wrap detail">
   <a class="back" href="index.html#projects">All projects</a>
-  <div class="detail-heading"><p class="eyebrow">Computational optics</p><h1>Wavefront aberrations</h1><p class="lede">I used MATLAB to sweep six aberrations across the same circular pupil. Each phase map sits beside its interferogram.</p></div>
+  <div class="detail-heading"><p class="eyebrow">Computational optics</p><h1>Wavefront aberrations</h1><p class="lede">Phase maps and interferograms for six Zernike aberrations.</p></div>
   <article class="research-content">
 <section class="contribution">
   <h2>My Contributions</h2>
-  <p>I implemented six Zernike aberrations in MATLAB, computed their pupil phase and interference intensity, and used a common coefficient sweep to compare how the patterns evolve.</p>
+  <p>I modeled pupil phase and interference in MATLAB and swept each Zernike coefficient.</p>
 </section>
-<figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/wavefront/zernike_comparison.png"><img class="motion" loading="lazy" decoding="async" src="assets/wavefront/zernike_sweep.gif" alt="Six aberrations with synchronized phase and interference-intensity maps" width="1220" height="657"></picture><figcaption>Defocus and spherical aberration produce rings with different radial spacing. Horizontal and vertical coma turn the paired lobes by 90°. Changing the astigmatism orientation rotates the fringe pattern by 45°.</figcaption></figure>
+<figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/wavefront/zernike_comparison.png"><img class="motion" loading="lazy" decoding="async" src="assets/wavefront/zernike_sweep.gif" alt="Six aberrations with synchronized phase and interference-intensity maps" width="1220" height="657"></picture><figcaption>Defocus and spherical aberration produce rings with different spacing. Coma lobes rotate by 90° and astigmatism fringes by 45°.</figcaption></figure>
 <div class="links"><a href="assets/wavefront/zernike_comparison.png">Static comparison</a><a href="assets/wavefront/zernike_comparison.pdf">Print-ready comparison</a></div>
 <h2 id="forward-model">Forward model</h2>
-<p>The MATLAB model applies one aberration at a time across a 20 mm pupil. I used a wavelength of \(632.8\,\mathrm{nm}\) and an optical path scale of \(\Delta=1\,\mu\mathrm{m}\).</p>
+<p>The model uses a 20 mm pupil, a \(632.8\,\mathrm{nm}\) wavelength, and an optical path scale \(\Delta=1\,\mu\mathrm{m}\).</p>
 <div class="math-display">$$
 \begin{aligned}
 \Delta\phi(\rho,\theta) &amp;= \frac{2\pi}{\lambda}\,c\,\Delta\,Z(\rho,\theta),\\
 I(\rho,\theta) &amp;= 2\bigl[1+\cos\bigl(\Delta\phi(\rho,\theta)\bigr)\bigr].
 \end{aligned}
 $$</div>
-<p>Here \(\rho\) is normalized radius, \(\theta\) is azimuth, \(c\) is the swept coefficient, and \(Z\) is the aberration polynomial. When \(c=0\), the pupil is uniformly bright. Reversing \(c\) flips the phase and reproduces the same intensity pattern because cosine is even.</p>
+<p>\(\rho\) and \(\theta\) are pupil coordinates, \(c\) is the swept coefficient, and \(Z\) is the Zernike polynomial. Intensity is uniform at \(c=0\) and unchanged when \(c\) flips sign.</p>
 <div class="links"><a href="https://github.com/muyi666111/Wavefront-Sensing-Simulation">Original MATLAB project</a></div>
 <h2>Project Resources</h2>
 <div class="links"><a href="https://doi.org/10.1371/journal.pone.0105615">Zernike visualization reference (Figure 3)</a></div>

@@ -409,7 +409,7 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
   scroll-margin-top: 1rem;
 }
 
-.single-ring-study {
+.wdm-study {
   margin-top: 2.75rem;
 }
 
@@ -430,6 +430,7 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
   }
 }
 
+.single-ring-study > h2,
 .wdm-study > h2 {
   margin-top: .55rem;
 }
@@ -441,4 +442,19 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
 .wdm-transient video {
   aspect-ratio: 1496 / 2002;
   background: #0c1221;
+}
+
+.wdm-model {
+  margin-block: 1.5rem;
+}
+
+.wdm-model summary {
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.wdm-model > p {
+  max-width: 76ch;
+  margin-top: .75rem;
 }
