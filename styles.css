@@ -404,9 +404,30 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
   margin-top: .3rem;
 }
 
-.wdm-study {
-  margin-top: 2.75rem;
+.wdm-study,
+.single-ring-study {
   scroll-margin-top: 1rem;
+}
+
+.single-ring-study {
+  margin-top: 2.75rem;
+}
+
+.wdm-field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .65rem;
+}
+
+.wdm-field-grid img {
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 650px) {
+  .wdm-field-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .wdm-study > h2 {
