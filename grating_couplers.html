@@ -27,13 +27,13 @@
   </div></header>
   <main id="main" class="wrap detail">
   <a class="back" href="index.html#projects">All projects</a>
-  <div class="detail-heading"><p class="eyebrow">Silicon &amp; silicon nitride</p><h1>Grating couplers</h1><p class="lede">Fiber coupling in silicon and SiN at 1550 nm.</p></div>
+  <div class="detail-heading"><p class="eyebrow">Silicon photonics</p><h1>Grating Couplers</h1><p class="lede">Fiber coupling at 1550 nm.</p></div>
   <article class="research-content">
 <section class="contribution">
   <h2>My Contributions</h2>
-  <p>I compared straight and focusing silicon gratings, then estimated and swept the pitch, fill factor, and angle for SiN.</p>
+  <p>I compared straight and focusing silicon gratings in 2D and 3D FDTD.</p>
 </section>
-<div class="links"><a href="#designing-a-focusing-and-apodized-silicon-grating-coupler">Silicon design and optimization</a><a href="#silicon-nitride-grating-coupler">SiN parameter scans</a></div>
+<div class="links"><a href="#designing-a-focusing-and-apodized-silicon-grating-coupler">Silicon design and optimization</a><a href="sin_wdm.html#gc">SiN grating for WDM</a></div>
 <h2 id="designing-a-focusing-and-apodized-silicon-grating-coupler">Focusing Silicon Grating</h2>
 <p>The shallow-etched grating couples light into a 500 nm waveguide. Ripple and lower transmission in the 3D straight design motivated the focusing design.</p>
 <div class="table-wrap"><table><thead><tr><th scope="col">Design and purpose</th><th scope="col">Simulated peak coupling</th><th scope="col">Peak wavelength</th></tr></thead><tbody><tr><td>2D straight grating to establish a starting geometry</td><td>69.2%</td><td>1550 nm</td></tr>
@@ -59,7 +59,10 @@
 <tr><td>Dual-etch SOI SWG<a class="citation" href="https://doi.org/10.1364/OL.40.004190">Daniel Benedikovic <em>et al.</em>, <em>Optics Letters</em> 40(18), 4190–4193 (2015)</a></td><td>Two etch depths</td><td>−1.1</td><td>−1.3</td><td>52 nm (3 dB)</td></tr>
 <tr><td>Slanted grating<a class="citation" href="https://doi.org/10.1109/LPT.2007.897293">Jonathan Schrauwen <em>et al.</em>, <em>IEEE Photonics Technology Letters</em> 19(11), 816–818 (2007)</a></td><td>Slanted etch</td><td>−1.9</td><td>−3.4</td><td>80 nm (3 dB)</td></tr><tr class="this-work"><td>This work</td><td>Single shallow etch on SOI, focusing and apodized</td><td>−2.56</td><td>—</td><td>61.05 nm (3 dB)</td></tr></tbody></table></div>
 <div class="links"><a href="https://github.com/muyi666111/Focusing_Apodized_Grating_Coupler/blob/main/Paper.pdf">Full report</a></div>
-<h2 id="silicon-nitride-grating-coupler">Silicon nitride grating coupler</h2>
+<details class="wdm-layouts">
+<summary>SiN grating coupler · supporting simulations</summary>
+<h2 id="silicon-nitride-grating-coupler">SiN grating coupler</h2>
+<p><a href="sin_wdm.html#gc">Back to the eight-channel WDM circuit</a></p>
 <p>I simulated a fully etched 300 nm SiN layer on 4.4 µm of buried oxide. The lower effective index of SiN requires a longer grating pitch. <a href="assets/grating_coupler/sin_cross_section.png">Layer-stack schematic</a></p>
 <p>First-order phase matching uses a fill-factor-weighted estimate of the grating index.</p>
 <div class="math-display">$$
@@ -76,6 +79,7 @@ $$</div>
 <h3 id="field-and-spectral-verification">Field and spectral verification</h3>
 <figure><a class="figure-link" href="assets/grating_coupler/sin_archive_field_1550.png" aria-label="Original SiN grating field maps at 1550 nm (full size)"><img loading="lazy" src="assets/grating_coupler/sin_archive_field_1550.png" alt="Original SiN grating field maps at 1550 nm" width="4260" height="2040"></a><figcaption>Out-of-plane field and total |E|² at 1550 nm.</figcaption></figure>
 <figure><a class="figure-link" href="assets/grating_coupler/sin_spectrum.png" aria-label="Original SiN grating transmission spectrum (full size)"><img loading="lazy" src="assets/grating_coupler/sin_spectrum.png" alt="Original SiN grating transmission spectrum" width="4260" height="2460"></a><figcaption>Validation yields 41.16% peak transmission at 1526.67 nm and 34.61% at 1550 nm.</figcaption></figure>
+</details>
 <div class="references">
   <p><a class="citation" href="https://doi.org/10.3390/mi11070666">Lirong Cheng <em>et al.</em>, <em>Micromachines</em> 11(7), 666 (2020)</a></p>
 </div>

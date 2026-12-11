@@ -22,30 +22,36 @@
     </nav>
   </div></header>
   <main id="main" class="wrap detail">
-  <a class="back" href="index.html#projects">All projects</a>
-  <div class="detail-heading"><p class="eyebrow">Waveguide coupling</p><h1>SiN directional coupler</h1><p class="lede">Mode and FDTD sweeps for a SiN coupler at 1550 nm.</p></div>
-  <article class="research-content">
-<section class="contribution">
-  <h2>My Contributions</h2>
-  <p>I selected the gap from even and odd modes, laid out half-cosine S-bends, and swept bend and coupling lengths in 3D FDTD.</p>
-</section>
-<figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/directional_coupler/pulse_preview.png"><img class="motion" loading="lazy" decoding="async" src="assets/directional_coupler/pulse.gif" alt="A simulated pulse transfers from the upper waveguide to the lower waveguide" width="1280" height="322"></picture><figcaption>TE pulse transfer in the 16 µm layout. Red and blue show signed E<sub>y</sub> on a nonlinear scale.</figcaption></figure>
-<div class="links"><a href="assets/directional_coupler/pulse_keyframes.png">Three key frames</a></div>
-<h2 id="selecting-the-gap">Selecting the gap</h2>
-<figure><a class="figure-link" href="assets/directional_coupler/gap_sweep.png" aria-label="Coupling length versus waveguide gap from the SiN eigenmode study (full size)"><img loading="lazy" src="assets/directional_coupler/gap_sweep.png" alt="Coupling length versus waveguide gap from the SiN eigenmode study" width="2817" height="1288"></a><figcaption>The first full-transfer length rises from 17.33 µm at a 200 nm gap to 171.10 µm at 1000 nm. At the selected 300 nm gap, it is 23.55 µm.</figcaption></figure>
-<h2 id="designing-the-s-bends">Designing the S-bends</h2>
-<figure><a class="figure-link" href="assets/directional_coupler/layout.png" aria-label="SiN coupler layout and inset showing the S-bend shape (full size)"><img loading="lazy" src="assets/directional_coupler/layout.png" alt="SiN coupler layout and inset showing the S-bend shape" width="2730" height="1407"></a><figcaption>Each 1 µm-wide guide shifts by 0.85 µm. The 13 µm S-bend has a minimum radius of 40.29 µm and peak curvature of 0.02482 µm⁻¹.</figcaption></figure>
-<figure><a class="figure-link" href="assets/directional_coupler/06_transition_fields_all.png" aria-label="Simulated field maps across the S-bend length sweep (full size)"><img loading="lazy" src="assets/directional_coupler/06_transition_fields_all.png" alt="Simulated field maps across the S-bend length sweep" width="2700" height="1800"></a><figcaption>1550 nm fields on linear and log scales.</figcaption></figure>
-<figure><a class="figure-link" href="assets/directional_coupler/07_transition_transmission.png" aria-label="Simulated transmission versus S-bend length (full size)"><img loading="lazy" src="assets/directional_coupler/07_transition_transmission.png" alt="Simulated transmission versus S-bend length" width="2140" height="1200"></a><figcaption>With a 12 µm straight section, total output TE power rises from 28.88% to 97.26% as each bend grows from 4 to 13 µm. Using 13 µm bends saves 4 µm overall compared with 15 µm bends.</figcaption></figure>
-<h2 id="routing-power-with-the-straight-section">Routing power with the straight section</h2>
-<figure><a class="figure-link" href="assets/directional_coupler/port_flux.png" aria-label="Through-port and cross-port simulated net flux versus straight coupling length (full size)"><img loading="lazy" src="assets/directional_coupler/port_flux.png" alt="Through-port and cross-port simulated net flux versus straight coupling length" width="2280" height="1240"></a><figcaption>At 1550 nm, sampled cross-port net flux peaks at 98.35% for 16 µm, with 97.79% in the fundamental TE mode. Sampled through-port flux peaks at 97.05% for 36 µm.</figcaption></figure>
-<h3 id="where-the-field-goes">Where the field goes</h3>
-<figure><a class="figure-link" href="assets/directional_coupler/length_scan_fields.png" aria-label="Combined field intensity maps for all 13 coupling lengths from 0 to 48 µm (full size)"><img loading="lazy" src="assets/directional_coupler/length_scan_fields.png" alt="Combined field intensity maps for all 13 coupling lengths from 0 to 48 µm" width="2688" height="4253"></a><figcaption>Normalized |E|² for all 13 layouts on one linear scale. Gray lies outside the monitor.</figcaption></figure>
-<div class="links"><a href="assets/directional_coupler/gap_sweep.csv">Gap sweep CSV</a><a href="assets/directional_coupler/transition_summary.csv">Transition sweep CSV</a><a href="assets/directional_coupler/length_sweep.csv">Length sweep CSV</a></div>
-<p>The 16 µm pulse uses a 1500–1600 nm source. The power sweep is at 1550 nm.</p>
-
-</article>
-  <nav class="next" aria-label="Project navigation"><a href="index.html#projects">All projects</a><a href="soi_mzi.html">Next project <strong>SOI Mach–Zehnder interferometer</strong></a></nav>
+  <a class="back" href="sin_wdm.html#dc">Eight-channel SiN WDM</a>
+  <div class="detail-heading mzi-heading">
+    <p class="eyebrow">Component simulation · 1550 nm</p>
+    <h1>SiN Directional Couplers</h1>
+    <p class="lede">The WDM filters use five splitting ratios. I varied the waveguide gap and coupling length to set the fraction of light sent to the cross port.</p>
+  </div>
+  <article class="research-content dc-study">
+<figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/directional_coupler/pulse_preview.png"><img class="motion" loading="lazy" decoding="async" src="assets/directional_coupler/pulse.gif" alt="A simulated pulse transfers from the upper waveguide to the lower waveguide" width="1280" height="322"></picture><figcaption>Pulse propagation in a directional coupler. <a href="assets/directional_coupler/pulse_keyframes.png">Three still frames</a></figcaption></figure>
+    <figure>
+      <a class="figure-link" href="assets/sin-wdm/splitter-ratios.png">
+        <img src="assets/sin-wdm/splitter-ratios.png" width="2240" height="2040" loading="lazy" alt="Simulated fields for five SiN couplers targeting 50%, 20%, 29%, 8%, and 4% cross coupling.">
+      </a>
+      <figcaption>At 1550 nm, all five simulated splitting ratios were within 0.04 percentage points of their targets.</figcaption>
+    </figure>
+    <details class="wdm-layouts">
+      <summary>Supporting simulations and data</summary>
+      <div class="links">
+        <a id="selecting-the-gap" href="assets/directional_coupler/gap_sweep.png">Gap sweep</a>
+        <a id="designing-the-s-bends" href="assets/directional_coupler/layout.png">S-bend geometry</a>
+        <a href="assets/directional_coupler/06_transition_fields_all.png">Bend fields</a>
+        <a href="assets/directional_coupler/07_transition_transmission.png">Bend transmission</a>
+        <a id="routing-power-with-the-straight-section" href="assets/directional_coupler/port_flux.png">Port flux</a>
+        <a id="where-the-field-goes" href="assets/directional_coupler/length_scan_fields.png">Coupling-length sweep</a>
+        <a href="assets/directional_coupler/gap_sweep.csv" download>Gap data CSV</a>
+        <a href="assets/directional_coupler/transition_summary.csv" download>Bend data CSV</a>
+        <a href="assets/directional_coupler/length_sweep.csv" download>Length data CSV</a>
+      </div>
+    </details>
+  </article>
+  <nav class="next" aria-label="Project navigation"><a href="sin_wdm.html#dc">Back to WDM</a><a href="sin_wdm.html#mzi">Next component <strong>Mach–Zehnder interferometers</strong></a></nav>
 </main>
   <footer class="footer"><div class="wrap footer-inner"><p>Yuanzhang Yang <span>·</span> Sun Yat-sen University</p><a href="https://github.com/muyi666111">GitHub</a></div></footer>
 </body>

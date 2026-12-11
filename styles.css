@@ -464,25 +464,22 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
 .project-grid.group-2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
-@media (min-width: 951px) {
-  .project-grid.group-5 {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+/* Four equally sized projects, with the SiN components under WDM. */
+@media (min-width: 1100px) {
+  .project-grid.group-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
-  .group-5 .project-card {
-    grid-column: span 2;
+  .group-4 .card-copy {
+    padding: 1rem;
   }
-  .group-5 .project-card:nth-child(n+4) {
-    grid-column: span 3;
+  .group-4 h3 {
+    font-size: 1.27rem;
+    line-height: 1.16;
   }
 }
-@media (min-width: 651px) and (max-width: 950px) {
-  .group-5 .project-card:last-child {
-    grid-column: 1 / -1;
-  }
-  .group-5 .project-card:last-child > a {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
+@media (min-width: 651px) and (max-width: 1099px) {
+  .project-grid.group-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-width: 650px) {
@@ -592,17 +589,6 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
   scroll-margin-top: 10rem;
 }
 
-.sin-progress {
-  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-  gap: clamp(1.5rem, 3.5vw, 3rem);
-}
-.sin-progress h2 {
-  margin-top: .75rem;
-}
-.sin-progress strong {
-  color: var(--accent);
-}
-
 .mzi-heading {
   max-width: none;
 }
@@ -641,5 +627,98 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
   .mzi-figures #device img {
     max-height: 460px;
     object-fit: contain;
+  }
+}
+
+/* SiN components and circuit */
+.mzi-heading .lede {
+  max-width: 80ch;
+}
+.design-source {
+  margin-top: .85rem;
+  font-size: .94rem;
+}
+.sin-study > h2:first-child {
+  margin-top: .7rem;
+}
+.sin-study > section {
+  margin-top: 2.5rem;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 1rem;
+}
+.sin-study h2 {
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  margin-top: 2rem;
+}
+.sin-study section > p {
+  max-width: 78ch;
+  margin-bottom: 1.2rem;
+}
+.sin-pair, .sin-comparison, .sin-circuit {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.sin-study figure {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  scroll-margin-top: 1rem;
+}
+.sin-study .figure-link {
+  display: grid;
+  align-items: center;
+  flex: 1;
+  cursor: zoom-in;
+}
+.sin-study figcaption strong, .sin-circuit strong {
+  color: var(--ink);
+}
+.sin-study #mzi .sin-pair {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+}
+.sin-comparison, .sin-circuit {
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: center;
+}
+.sin-comparison {
+  margin-top: 1rem;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+}
+.sin-comparison table {
+  min-width: 0;
+  margin: 1rem 0;
+  font-variant-numeric: tabular-nums;
+}
+.sin-comparison th, .sin-comparison td {
+  padding: .5rem clamp(.32rem, .85vw, .75rem);
+  white-space: nowrap;
+  font-size: clamp(.81rem, 1.25vw, .94rem);
+}
+.sin-comparison h3, .sin-circuit h2 {
+  margin-top: 0;
+}
+.sin-circuit {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  padding-top: 2rem;
+}
+.sin-circuit p + p {
+  margin-top: .9rem;
+}
+.dc-study figure {
+  max-width: 850px;
+  margin-inline: auto;
+}
+@media (max-width: 800px) {
+  .sin-pair, .sin-study #mzi .sin-pair, .sin-comparison, .sin-circuit {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sin-study #mzi .sin-pair img {
+    max-height: 375px;
+    object-fit: contain;
+  }
+  .sin-comparison table {
+    max-width: 430px;
   }
 }

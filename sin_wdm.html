@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="SiN WDM research by Yuanzhang Yang. GC, DC, and MZI simulations are complete. Layout, tape-out, and testing are in progress.">
   <meta name="theme-color" content="#eef3f2">
-  <title>SiN Photonic Devices and WDM Circuits | Yuanzhang Yang</title>
+  <title>Eight-Channel SiN WDM Demultiplexer | Yuanzhang Yang</title>
   <link rel="icon" type="image/svg+xml" href="mark.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -22,30 +22,83 @@
     </nav>
   </div></header>
   <main id="main" class="wrap detail">
-  <a class="back" href="index.html#projects">Selected Research</a>
-  <div class="detail-heading">
+  <a class="back" href="index.html#integrated">Integrated Photonics</a>
+  <div class="detail-heading mzi-heading">
     <p class="eyebrow">Ongoing research · September 2026 – Present</p>
-    <h1>Silicon Nitride Photonic Devices and WDM Circuits</h1>
-    <p class="lede">A C-band demultiplexer with cascaded Mach–Zehnder interferometers and eight outputs.</p>
+    <h1>Eight-Channel SiN WDM Demultiplexer</h1>
+    <p class="lede">I am adapting a published silicon demultiplexer to a 300 nm silicon nitride (SiN) platform. I retained the three-stage architecture and 3.2 nm channel spacing, then redesigned the couplers and delay arms for a shift from 1490 to 1550 nm.</p>
+    <p class="design-source"><a class="citation" href="https://doi.org/10.1364/OE.21.011652">Folkert Horst <em>et al.</em>, <em>Optics Express</em> 21(10), 11652–11658 (2013)</a></p>
   </div>
-  <article class="research-content">
-    <div class="device-intro sin-progress">
-      <section>
-        <h2>My Contributions</h2>
-        <p>With Prof. Ruijun Wang, I completed simulations of the grating coupler (GC), directional coupler (DC), and Mach–Zehnder interferometer (MZI).</p>
-        <p><strong>In progress</strong> · Circuit layout, tape-out, and testing.</p>
-      </section>
-      <figure>
-        <a class="figure-link" href="assets/covers/sin-wdm-layout.png"><img src="assets/covers/sin-wdm-layout.png" width="816" height="616" alt="SiN circuit layout showing one input, a branching network of interferometers, and eight outputs"></a>
-        <figcaption>WDM layout in progress. Scale bar, 0.4 mm.</figcaption>
+  <article class="research-content sin-study">
+    <h2>Coupling and splitting light</h2>
+    <div class="sin-pair">
+      <figure id="gc">
+        <a class="figure-link" href="assets/grating_coupler/sin_archive_field_1550.png">
+          <img src="assets/grating_coupler/sin_archive_field_1550.png" width="4260" height="2040" alt="Simulated field and intensity as light couples into the SiN waveguide at 1550 nm.">
+        </a>
+        <figcaption><strong>Grating coupler (GC).</strong> I designed the fiber input with a 1290 nm pitch, 50% fill factor, and 20° incidence angle. <a href="grating_couplers.html#silicon-nitride-grating-coupler">Parameter sweeps</a></figcaption>
+      </figure>
+      <figure id="dc">
+        <a class="figure-link" href="assets/sin-wdm/splitter.png">
+          <img src="assets/sin-wdm/splitter.png" width="2728" height="638" alt="Simulated field in a balanced SiN directional coupler at 1550 nm.">
+        </a>
+        <figcaption><strong>Directional coupler (DC).</strong> I simulated five splitting ratios for the filter stages. The 50:50 design shown here gives a 50.02% cross-port share. <a href="directional_coupler.html">Coupler simulations</a></figcaption>
       </figure>
     </div>
-    <h2>Component Simulations</h2>
-    <div class="links">
-      <a href="grating_couplers.html#silicon-nitride-grating-coupler">Grating coupler</a>
-      <a href="directional_coupler.html">Directional coupler</a>
-    </div>
+
+    <section id="mzi">
+      <h2>Mach–Zehnder interferometers (MZIs)</h2>
+      <p>Two DCs split and recombine light along unequal paths. I varied one arm’s length to set the free spectral range (FSR), the spacing between transmission peaks.</p>
+      <div class="sin-pair">
+        <figure>
+          <a class="figure-link" href="assets/sin-wdm/field-a.png">
+            <img src="assets/sin-wdm/field-a.png" width="1810" height="1196" loading="lazy" decoding="async" alt="SiN interferometer A at 1550 nm. The field follows both arms and recombines at the bar output.">
+          </a>
+          <figcaption><strong>Electric field at 1550 nm.</strong> Design A, with a 12.8 nm target FSR. <a href="assets/sin-wdm/field-b.png">View design B</a></figcaption>
+        </figure>
+        <figure>
+          <a class="figure-link" href="assets/sin-wdm/mzi-design.svg">
+            <img src="assets/sin-wdm/mzi-design.svg" width="413" height="330" loading="lazy" decoding="async" alt="Overlay of the two interferometers. The solid and dashed paths share the same short arm.">
+          </a>
+          <figcaption><strong>Device schematic.</strong> The two designs share the same short arm and bend radius.</figcaption>
+        </figure>
+      </div>
+      <div class="sin-comparison">
+        <figure>
+          <a class="figure-link" href="assets/sin-wdm/spectra.png">
+            <img src="assets/sin-wdm/spectra.png" width="3707" height="2291" alt="Simulated bar and cross spectra for B above and A below. The horizontal axis is wavelength relative to 1550 nm." loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>Transmission spectra.</strong> Design B above, A below. Zero marks 1550 nm.</figcaption>
+        </figure>
+        <div>
+          <h3>Target and simulated FSR</h3>
+          <table aria-label="Free spectral range in nanometers">
+            <thead><tr><th scope="col">Design</th><th scope="col">Target</th><th scope="col">Simulated</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">A</th><td>12.8 nm</td><td>11.354 nm</td></tr>
+              <tr><th scope="row">B</th><td>25.6 nm</td><td>22.564 nm</td></tr>
+            </tbody>
+          </table>
+          <p>In 2D effective-index FDTD, reducing the arm-length difference from 96.8 to 48.6 µm nearly doubled the FSR.</p>
+        </div>
+      </div>
+    </section>
+    <section id="circuit" class="sin-circuit">
+      <div>
+        <h2>From one input to eight outputs</h2>
+        <p>I connected seven MZI filters in a three-stage layout. The first stage separates odd and even channels. The next two divide each group into pairs and then individual wavelengths.</p>
+        <p>The three stages target FSRs of 6.4, 12.8, and 25.6 nm.</p>
+        <p><strong>Project status.</strong> GC, DC, and MZI simulations are complete. Circuit layout, tape-out, and testing are in progress.</p>
+      </div>
+      <figure>
+        <a class="figure-link" href="assets/covers/sin-wdm-layout.png">
+          <img src="assets/covers/sin-wdm-layout.png" width="816" height="616" loading="lazy" alt="WDM layout showing a three-stage tree of interferometers between one input and eight outputs.">
+        </a>
+        <figcaption>WDM layout in progress. Scale bar, 0.4 mm.</figcaption>
+      </figure>
+    </section>
   </article>
+  <nav class="next" aria-label="Project navigation"><a href="index.html#integrated">Integrated Photonics</a><a href="index.html#crystals">Next section <strong>Photonic Crystals</strong></a></nav>
 </main>
   <footer class="footer"><div class="wrap footer-inner"><p>Yuanzhang Yang <span>·</span> Sun Yat-sen University</p><a href="https://github.com/muyi666111">GitHub</a></div></footer>
 </body>
