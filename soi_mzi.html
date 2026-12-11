@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="3D FDTD simulations of an unbalanced Mach–Zehnder interferometer on 220 nm SOI. Electric field, transmission spectra, free spectral range, and device geometry.">
+  <meta name="theme-color" content="#eef3f2">
+  <title>SOI Mach–Zehnder Interferometer | Yuanzhang Yang</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="project-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header"><div class="wrap header-inner">
+    <a class="wordmark" href="index.html"><img src="mark.svg" width="30" height="30" alt=""><span>Yuanzhang Yang</span></a>
+    <nav aria-label="Main">
+      <a href="index.html#projects">Research</a>
+      <a href="index.html#experiments">Experiments</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div></header>
+  <main id="main" class="wrap detail">
+  <a class="back" href="index.html#integrated">Integrated Photonics</a>
+  <div class="detail-heading mzi-heading">
+    <p class="eyebrow">220 nm silicon-on-insulator · 3D FDTD</p>
+    <h1>SOI Mach–Zehnder Interferometer</h1>
+  </div>
+  <article class="research-content mzi-figures" aria-label="Device and simulation results">
+    <div class="mzi-pair">
+      <figure id="electric-field">
+        <a class="figure-link" href="assets/soi-mzi/field-1550.png">
+          <img src="assets/soi-mzi/field-1550.png" width="2766" height="1547" alt="Simulated electric field in the silicon midplane at 1550 nm. Light enters at the upper left and exits mainly through the lower cross port." fetchpriority="high">
+        </a>
+        <figcaption><strong>Electric field at 1550 nm.</strong> Light exits mainly through the cross port (FSR = 12.8 nm).</figcaption>
+      </figure>
+      <figure id="device">
+        <a class="figure-link" href="assets/soi-mzi/device.png">
+          <img src="assets/soi-mzi/device.png" width="2880" height="2992" alt="Two directional couplers connect unequal silicon waveguide arms with 5 µm bend radii and an arm-length difference of 41.355 µm." decoding="async">
+        </a>
+        <figcaption><strong>Device schematic.</strong> ΔL = 41.355 µm. Couplers and leads are drawn shorter for clarity.</figcaption>
+      </figure>
+    </div>
+    <div class="mzi-pair">
+      <figure id="transmission">
+        <a class="figure-link" href="assets/soi-mzi/transmission.png">
+          <img src="assets/soi-mzi/transmission.png" width="2600" height="1860" alt="Six simulated transmission spectra over 1530–1570 nm. Red traces show the bar port and gray traces show the cross port." loading="lazy" decoding="async">
+        </a>
+        <figcaption><strong>Transmission spectra.</strong> Bar and cross outputs for six values of ΔL, centered on 1550 nm.</figcaption>
+      </figure>
+      <figure id="free-spectral-range">
+        <a class="figure-link" href="assets/soi-mzi/fsr-fit.png">
+          <img src="assets/soi-mzi/fsr-fit.png" width="2496" height="1500" alt="Simulated free spectral range decreases from 38.16 to 6.41 nm as the arm-length difference increases from 13.784 to 82.703 µm." loading="lazy" decoding="async">
+        </a>
+        <figcaption><strong>ΔL and free spectral range.</strong> As ΔL increases from 13.78 to 82.70 µm, the simulated FSR falls from 38.16 to 6.41 nm.</figcaption>
+      </figure>
+    </div>
+  </article>
+  <nav class="next" aria-label="Project navigation"><a href="index.html#integrated">Integrated Photonics</a><a href="sin_wdm.html">Next project <strong>SiN devices and WDM circuits</strong></a></nav>
+</main>
+  <footer class="footer"><div class="wrap footer-inner"><p>Yuanzhang Yang <span>·</span> Sun Yat-sen University</p><a href="https://github.com/muyi666111">GitHub</a></div></footer>
+</body>
+</html>
