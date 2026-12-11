@@ -418,17 +418,17 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
   max-width: 480px;
 }
 
-.wdm-model {
+.wdm-layouts {
   margin-block: 1.5rem;
 }
 
-.wdm-model summary {
+.wdm-layouts summary {
   color: var(--accent);
   cursor: pointer;
   font-weight: 650;
 }
 
-.wdm-model > p {
+.wdm-layouts > p {
   max-width: 76ch;
   margin-top: .75rem;
 }
@@ -505,6 +505,7 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
     scroll-margin-top: 9.9rem;
   }
 }
+.project-card .card-art.original-cover,
 .project-card .card-art.schematic {
   background: #fff;
 }
@@ -585,4 +586,15 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
 }
 #experiments-title {
   scroll-margin-top: 10rem;
+}
+
+.sin-progress {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: clamp(1.5rem, 3.5vw, 3rem);
+}
+.sin-progress h2 {
+  margin-top: .75rem;
+}
+.sin-progress strong {
+  color: var(--accent);
 }

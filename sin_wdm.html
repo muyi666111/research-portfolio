@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ongoing silicon nitride component and WDM circuit research by Yuanzhang Yang.">
+  <meta name="description" content="SiN WDM research by Yuanzhang Yang. GC, DC, and MZI simulations are complete. Layout, tape-out, and testing are in progress.">
   <meta name="theme-color" content="#eef3f2">
   <title>SiN Photonic Devices and WDM Circuits | Yuanzhang Yang</title>
   <link rel="icon" type="image/svg+xml" href="mark.svg">
@@ -26,22 +26,29 @@
   <div class="detail-heading">
     <p class="eyebrow">Ongoing research · September 2026 – Present</p>
     <h1>Silicon Nitride Photonic Devices and WDM Circuits</h1>
-    <p class="lede">SiN components for a C-band WDM circuit.</p>
+    <p class="lede">A C-band demultiplexer with cascaded Mach–Zehnder interferometers and eight outputs.</p>
   </div>
   <article class="research-content">
-    <h2>My Contributions</h2>
-    <p>With Prof. Ruijun Wang, I modeled SiN waveguides and couplers. I am working on the circuit layout and tape-out.</p>
+    <div class="device-intro sin-progress">
+      <section>
+        <h2>My Contributions</h2>
+        <p>With Prof. Ruijun Wang, I completed simulations of the grating coupler (GC), directional coupler (DC), and Mach–Zehnder interferometer (MZI).</p>
+        <p><strong>In progress</strong> · Circuit layout, tape-out, and testing.</p>
+      </section>
+      <figure>
+        <a class="figure-link" href="assets/covers/sin-wdm-layout.png"><img src="assets/covers/sin-wdm-layout.png" width="816" height="616" alt="SiN circuit layout showing one input, a branching network of interferometers, and eight outputs"></a>
+        <figcaption>SiN WDM layout in progress. Scale bar, 0.4 mm.</figcaption>
+      </figure>
+    </div>
     <h2>Component Simulation Results</h2>
     <ul>
       <li>The <a href="grating_couplers.html#silicon-nitride-grating-coupler">SiN grating coupler</a> reached 41.16% simulated peak net waveguide transmission at 1526.67 nm and 34.61% at the 1550 nm design wavelength.</li>
-      <li>The <a href="directional_coupler.html">SiN directional coupler</a> routes 97.79% of input power to the cross-port TE₀ mode at 1550 nm in the 16 µm model.</li>
+      <li>The <a href="directional_coupler.html">SiN directional coupler</a> transfers 97.79% of input power to the cross-port TE₀ mode at 1550 nm with a 16 µm coupling length.</li>
     </ul>
     <figure>
       <a class="figure-link" href="assets/grating_coupler/sin_spectrum.png"><img src="assets/grating_coupler/sin_spectrum.png" width="4260" height="2460" alt="Simulated net waveguide transmission spectrum of the SiN grating coupler" loading="lazy"></a>
       <figcaption>Simulated SiN grating-coupler transmission.</figcaption>
     </figure>
-    <h2>Circuit Status</h2>
-    <p>Circuit tests are planned after fabrication.</p>
     <h2>Project Resources</h2>
     <div class="links">
       <a href="grating_couplers.html#silicon-nitride-grating-coupler">SiN grating coupler data</a>

@@ -28,7 +28,7 @@
   </div>
   <article class="research-content single-ring-study" id="single-ring" aria-labelledby="single-ring-title">
 <h2 id="single-ring-title">Single Silicon Microring</h2>
-<p>I modeled a 10 µm-radius silicon ring with a 190 nm bus gap and extracted its resonance metrics in Lumerical.</p>
+<p>I simulated a silicon ring with a 10 µm radius and a 190 nm bus gap and extracted its resonance metrics in Lumerical.</p>
 <figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/microring/time_preview.png"><img class="motion" loading="lazy" decoding="async" src="assets/microring/time_domain.gif" alt="Simulated pulse coupling in a silicon microring" width="620" height="650"></picture><figcaption>Pulse coupling from the bus into the ring. Red and blue show signed H<sub>z</sub> on a nonlinear scale.</figcaption></figure>
 <div class="links"><a href="assets/microring/time_preview.png">Still frame</a></div>
 <p>Simulated Q ≈ 3.1 × 10⁴, extinction ratio 9.7 dB, and free spectral range 12.1 nm.</p>
@@ -50,7 +50,7 @@
       </a>
       <figcaption><strong>Each wavelength lights up its matching drop port.</strong> Steady-state |E|² on a shared dB scale. Field maps use the earlier mesh. Spectra and metrics use the refined mesh. <a href="assets/microring/wdm/four-wavelength-fields.png">Full resolution</a></figcaption>
     </figure>
-    <p>I modeled one ring per channel (4×1) and two directly coupled rings per channel (4×2). The dual-ring design passed 96.7–97.5% of input power to each selected drop port at its center wavelength.</p>
+    <p>I compared channels with one ring (4×1) and two directly coupled rings (4×2). The dual-ring design passed 96.7–97.5% of input power to each selected drop port at its center wavelength.</p>
     <p id="wdm-source"><a class="citation" href="https://doi.org/10.1109/JLT.2013.2273391">Peter De Heyn <em>et al.</em>, <em>Journal of Lightwave Technology</em> 31(16), 2785–2792 (2013)</a></p>
     <h3>Simulated Filter Performance</h3>
   <figure>
@@ -82,12 +82,12 @@
       <figcaption>1546.397 nm pulse in one dual-ring channel, from the bus through both rings to the drop port.</figcaption>
     </figure>
 
-    <details class="wdm-model">
-      <summary>Model and layouts</summary>
+    <details class="wdm-layouts">
+      <summary>Simulation setup and layouts</summary>
       <p>I solved the TE₀ mode of a 450 × 220 nm Si waveguide, swept the coupling gaps, and simulated both layouts in Lumerical MODE. The bend radius is 6.55 µm. Each straight segment grows by 60.5 nm per channel.</p>
       <figure>
     <a class="figure-link" href="assets/microring/wdm/routing-overview.svg"><img src="assets/microring/wdm/routing-overview.svg" width="952" height="606" alt="Four pairs of color-coded microrings, simulated transmission spectra, and a port-power matrix at the four channel centers" loading="lazy" decoding="async"></a>
-    <figcaption>Refined eight-ring model, transmission spectra, and power at each drop port.</figcaption>
+    <figcaption>Refined eight-ring design, transmission spectra, and power at each drop port.</figcaption>
   </figure>
 
   <figure>
