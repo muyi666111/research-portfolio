@@ -8,6 +8,7 @@
   <title>Yuanzhang Yang | Research Portfolio</title>
   <link rel="icon" type="image/svg+xml" href="mark.svg">
   <link rel="stylesheet" href="styles.css">
+  <script src="projects.js" defer></script>
 </head>
 <body class="portfolio-home">
   <a class="skip" href="#main">Skip to content</a>
@@ -44,7 +45,13 @@
 
 <section class="portfolio-section" id="projects" aria-labelledby="project-title">
   <div class="section-heading"><h2 id="project-title">Selected Research</h2></div>
-  <div class="project-grid">
+  <nav class="project-categories" aria-label="Research categories">
+      <a id="integrated" href="#integrated" aria-controls="integrated-cards">Integrated Photonics</a>
+      <a id="crystals" href="#crystals" aria-controls="crystals-cards">Photonic Crystals</a>
+      <a id="optics" href="#optics" aria-controls="optics-cards">Computational Optics</a>
+      <a id="experiments" href="#experiments" aria-controls="experiments-cards"><span id="experiments-title">Experiments</span></a>
+  </nav>
+  <div class="project-grid group-4" id="integrated-cards" role="region" aria-labelledby="integrated">
     <article class="project-card">
       <a href="grating_couplers.html">
         <div class="card-art"><img src="assets/covers/grating.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
@@ -59,7 +66,7 @@
       <a href="microring.html">
         <div class="card-art"><img src="assets/covers/microring-wdm-fields.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
         <div class="card-copy">
-          <p>Simulation &amp; literature reproduction</p>
+          <p>Simulation &amp; reproduction</p>
           <h3>Silicon Microrings and WDM</h3>
           <span>Single-ring resonance and four-channel WDM.</span>
         </div>
@@ -77,15 +84,27 @@
       </a>
     </article>
     <article class="project-card">
-      <a href="photonic_crystals.html#cavities">
-        <div class="card-art"><img src="assets/covers/cavity.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+      <a href="sin_wdm.html">
+        <div class="card-art"><img src="assets/covers/sin.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
         <div class="card-copy">
-          <p>Cavity reproduction studies</p>
+          <p>Ongoing research</p>
+          <h3>SiN Devices and WDM Circuits</h3>
+          <span>C-band waveguides and couplers for a SiN circuit.</span>
+        </div>
+      </a>
+    </article>
+  </div>
+  <div class="project-grid group-3" id="crystals-cards" role="region" aria-labelledby="crystals">
+    <article class="project-card">
+      <a href="photonic_crystals.html#cavities">
+        <div class="card-art schematic"><img src="assets/photonic_crystal/inp-membrane.png" width="470" height="321" alt="InP membrane photonic crystal on SOI" loading="lazy"></div>
+        <div class="card-copy">
+          <p>Literature reproduction</p>
           <h3>Photonic Crystal Cavities</h3>
           <span>Field maps for InP L8 and H1/H2 cavities.</span>
         </div>
       </a>
-      <p class="card-source"><a href="https://doi.org/10.1038/s41377-025-02074-8">InP design reference</a> · <a href="https://optics.ansys.com/hc/en-us/articles/360041567754-Photonic-crystal-cavity">H1/H2 reference model</a></p>
+      <p class="card-source"><a class="citation" href="https://doi.org/10.1038/s41377-025-02074-8">Cong Zeng <em>et al.</em>, <em>Light: Science &amp; Applications</em> 15(1), 98 (2026)</a> · <a class="license" rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
     </article>
     <article class="project-card">
       <a href="photonic_crystal_valley.html">
@@ -96,30 +115,19 @@
           <span>Interface modes along straight, Z-shaped, and Ω-shaped paths.</span>
         </div>
       </a>
-      <p class="card-source"><a href="https://doi.org/10.1038/s41467-019-08881-z">Original paper · He et al. (2019)</a></p>
-    </article>
-    <article class="project-card">
-      <a href="photonic_crystal_fisheye.html">
-        <div class="card-art"><img src="assets/covers/fisheye.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
-        <div class="card-copy">
-          <p>Literature reproduction</p>
-          <h3>Maxwell Fish-Eye Lens</h3>
-          <span>Graded-index crossings that connect opposite ports.</span>
-        </div>
-      </a>
-      <p class="card-source"><a href="https://doi.org/10.1016/j.photonics.2018.08.001">Original paper · Gilarlue et al. (2018)</a></p>
     </article>
     <article class="project-card">
       <a href="photonic_crystal_beam.html">
         <div class="card-art"><img src="assets/covers/beam.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
         <div class="card-copy">
-          <p>Reference model reproduction</p>
-          <h3>Photonic Crystal Beam Steering and Splitting</h3>
+          <p>Model reproduction</p>
+          <h3>Beam Steering and Splitting</h3>
           <span>Line-defect splitting and input-phase control.</span>
         </div>
       </a>
-      <p class="card-source"><a href="https://optics.ansys.com/hc/en-us/articles/360042039253-Photonic-crystal-optical-switch-using-line-defects">Original Ansys model</a></p>
     </article>
+  </div>
+  <div class="project-grid group-2" id="optics-cards" role="region" aria-labelledby="optics">
     <article class="project-card">
       <a href="wavefront_simulation.html">
         <div class="card-art"><img src="assets/covers/wavefront.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
@@ -131,24 +139,23 @@
       </a>
     </article>
     <article class="project-card">
-      <a href="sin_wdm.html">
-        <div class="card-art"><img src="assets/covers/sin.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+      <a href="photonic_crystal_fisheye.html">
+        <div class="card-art"><img src="assets/covers/fisheye.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
         <div class="card-copy">
-          <p>Ongoing research</p>
-          <h3>Silicon Nitride Photonic Devices and WDM Circuits</h3>
-          <span>C-band component design and simulation.</span>
+          <p>Literature reproduction</p>
+          <h3>Maxwell Fish-Eye Lens</h3>
+          <span>Graded-index crossings that connect opposite ports.</span>
         </div>
       </a>
     </article>
   </div>
-</section>
-
-<section class="portfolio-section" id="experiments" aria-labelledby="experiments-title">
-  <div class="section-heading"><h2 id="experiments-title">Experimental Research</h2></div>
-  <div class="experiment-pair">
+  <div class="project-grid group-2" id="experiments-cards" role="region" aria-labelledby="experiments">
     <article class="project-card">
       <a href="experiments.html#cqw-led">
-        <div class="card-art"><img src="assets/covers/led.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+        <div class="card-art schematic led-cover">
+          <img src="assets/experiments/cqw-stack.png" width="479" height="479" alt="Inverted CQW LED layer stack" loading="lazy">
+          <img src="assets/experiments/red-cqw-led.png" width="364" height="350" alt="Red electroluminescence from a fabricated device" loading="lazy">
+        </div>
         <div class="card-copy">
           <p>Device fabrication &amp; testing</p>
           <h3>Colloidal Quantum-Well LEDs</h3>
@@ -158,7 +165,7 @@
     </article>
     <article class="project-card">
       <a href="experiments.html#nanobeam">
-        <div class="card-art"><img src="assets/covers/nanobeam.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+        <div class="card-art schematic"><img src="assets/experiments/inp-nanobeam.webp" width="2167" height="726" alt="InP photonic crystal nanobeam with a silicon seed" loading="lazy" decoding="async"></div>
         <div class="card-copy">
           <p>Cavity design &amp; characterization</p>
           <h3>III–V Photonic Crystal Nanobeam Laser</h3>
@@ -174,13 +181,13 @@
   <article class="publication-feature publication-summary">
     <figure>
       <a href="publications.html#graphical-abstract"><img src="assets/covers/graphical-abstract.webp" width="960" height="540" alt="Graphical abstract showing four effects of thermal annealing in quantum-dot LED films" loading="lazy" decoding="async"></a>
-      <figcaption>Graphical abstract · Yang et al., <em>Advanced Optical Materials</em> (2026). © 2026 Wiley-VCH GmbH. <a href="https://doi.org/10.1002/adom.71559">Source</a></figcaption>
+      <figcaption><a class="citation" href="https://doi.org/10.1002/adom.71559">Yuanzhang Yang <em>et al.</em>, <em>Advanced Optical Materials</em> 14(32), e71559 (2026)</a> · © 2026 Wiley-VCH GmbH</figcaption>
     </figure>
     <div>
       <p class="eyebrow">First-author review</p>
       <h3><a href="publications.html">Research Progress on Annealing Strategies for High-Performance Quantum Dot Light-Emitting Diodes</a></h3>
       <p class="publication-authors"><strong>Yuanzhang Yang</strong>, Yubu Zhou, Yi Dai, Wei Cai, Baiquan Liu</p>
-      <p class="publication-journal"><em>Advanced Optical Materials</em>, 2026 · 14(32), e71559</p>
+      <p class="publication-journal"><em>Advanced Optical Materials</em> 14(32), e71559 (2026)</p>
       <p>I compared annealing in Cd-based and InP-based QLEDs and proposed layer-specific treatments.</p>
       <div class="timeline-links"><a href="publications.html">Publication overview</a> <a href="https://doi.org/10.1002/adom.71559">Publisher article · DOI 10.1002/adom.71559</a></div>
     </div>

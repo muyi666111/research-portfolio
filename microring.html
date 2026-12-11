@@ -33,7 +33,9 @@
 <div class="links"><a href="assets/microring/time_preview.png">Still frame</a></div>
 <p>Simulated Q ≈ 3.1 × 10⁴, extinction ratio 9.7 dB, and free spectral range 12.1 nm.</p>
 <figure><a class="figure-link" href="assets/microring/resonance.png" aria-label="Resonant field and through-port spectrum (full size)"><img loading="lazy" src="assets/microring/resonance.png" alt="Resonant field and through-port spectrum" width="2880" height="1360"></a><figcaption>Through-port transmission reaches 10.2% at 1566.76 nm.</figcaption></figure>
-<div class="links"><a href="https://doi.org/10.3389/fphy.2022.929033">Ring-and-bus schematic reference (porous-silicon device)</a></div>
+<div class="references">
+  <p><a class="citation" href="https://doi.org/10.3389/fphy.2022.929033">Rahul Kumar Gangwar, Jun Qin, and Xingjun Wang, <em>Frontiers in Physics</em> 10, 929033 (2022)</a></p>
+</div>
 </article>
 
   <article class="research-content wdm-study" id="wdm-demultiplexer" aria-labelledby="wdm-title">
@@ -46,16 +48,10 @@
         <img src="assets/microring/wdm/drop-3-field.webp" width="1600" height="616" alt="Electric-field intensity at 1551.082 nm. Drop 3 is the brightest drop output." loading="lazy" decoding="async">
         <img src="assets/microring/wdm/drop-4-field.webp" width="1600" height="616" alt="Electric-field intensity at 1553.537 nm. Drop 4 is the brightest drop output." loading="lazy" decoding="async">
       </a>
-      <figcaption><strong>Each wavelength lights up its matching drop port.</strong> Steady-state |E|² on a shared dB scale. Field maps use the earlier mesh. Spectra and metrics use the refined mesh. <a href="assets/microring/wdm/four-wavelength-fields.png">Full-resolution figure</a></figcaption>
+      <figcaption><strong>Each wavelength lights up its matching drop port.</strong> Steady-state |E|² on a shared dB scale. Field maps use the earlier mesh. Spectra and metrics use the refined mesh. <a href="assets/microring/wdm/four-wavelength-fields.png">Full resolution</a></figcaption>
     </figure>
     <p>I modeled one ring per channel (4×1) and two directly coupled rings per channel (4×2). The dual-ring design passed 96.7–97.5% of input power to each selected drop port at its center wavelength.</p>
-    <section class="project-provenance" aria-labelledby="wdm-source">
-      <h3 id="wdm-source">Original Design</h3>
-      <ul>
-        <li><a href="https://doi.org/10.1109/JLT.2013.2273391">De Heyn et al., <em>Journal of Lightwave Technology</em> 31(16), 2785–2792 (2013), Figs. 1–2</a></li>
-        <li><a href="https://www.photonics.intec.ugent.be/publications/publications.asp?ID=3204">Ghent University publication record</a></li>
-      </ul>
-    </section>
+    <p id="wdm-source"><a class="citation" href="https://doi.org/10.1109/JLT.2013.2273391">Peter De Heyn <em>et al.</em>, <em>Journal of Lightwave Technology</em> 31(16), 2785–2792 (2013)</a></p>
     <h3>Simulated Filter Performance</h3>
   <figure>
     <a class="figure-link" href="assets/microring/wdm/transmission-spectra.svg"><img src="assets/microring/wdm/transmission-spectra.svg" width="757" height="438" alt="Simulated through and four drop-port spectra comparing single-ring and dual-ring channels" loading="lazy" decoding="async"></a>
@@ -77,10 +73,12 @@
 
     <h3>Pulse Transfer Between Two Rings</h3>
     <figure class="wdm-transient">
-      <video controls playsinline preload="none" poster="assets/microring/wdm/double-ring-poster.webp" aria-label="Simulated pulse transfer from a bus to two rings and a drop waveguide">
-        <source src="assets/microring/wdm/double-ring-coupling.mp4" type="video/mp4">
-        <a href="assets/microring/wdm/double-ring-coupling.mp4">Download the coupling animation</a>
-      </video>
+      <a class="figure-link" href="assets/microring/wdm/double-ring-coupling.gif">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/microring/wdm/double-ring-poster.webp">
+          <img class="motion" src="assets/microring/wdm/double-ring-coupling.gif" width="770" height="1032" loading="lazy" decoding="async" alt="Pulse traveling from the input bus through two coupled microrings to the drop waveguide">
+        </picture>
+      </a>
       <figcaption>1546.397 nm pulse in one dual-ring channel, from the bus through both rings to the drop port.</figcaption>
     </figure>
 
@@ -100,6 +98,7 @@
 
     <h3>Data and Scripts</h3>
     <div class="links">
+      <a href="assets/microring/wdm/double-ring-coupling.mp4" download>Pulse animation MP4</a>
       <a href="assets/microring/wdm/te0-mode.svg">TE₀ mode profile</a>
       <a href="assets/microring/wdm/channel-performance.csv" download>Per-channel performance CSV</a>
       <a href="assets/microring/wdm/routing-port-power.csv" download>Port power CSV</a>
