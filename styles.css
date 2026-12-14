@@ -270,6 +270,10 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
   gap: 1rem;
 }
 
+.skill-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .skill-grid li,
 .honors-grid article {
   background: var(--surface);
