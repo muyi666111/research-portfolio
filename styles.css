@@ -728,11 +728,9 @@ picture{display:block}.research-content figure img.motion{max-height:75vh;object
 }
 
 /* SiN layout and measurements */
-.sin-phase {
-  margin-top: 1.75rem;
-}
-.sin-phase p + p {
-  margin-top: .9rem;
+.sin-study #circuit .design-source {
+  margin: .85rem 0 0;
+  color: var(--muted);
 }
 .sin-measurements .sin-bench {
   margin-bottom: 1rem;
