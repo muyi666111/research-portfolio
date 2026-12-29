@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="SiN WDM research by Yuanzhang Yang. GC, DC, and MZI simulations are complete. Layout, tape-out, and testing are in progress.">
+  <meta name="description" content="An eight-channel SiN WDM demultiplexer for 1550 nm. Component simulations, the complete GDS layout, and independent grating and microring measurements at 2 µm.">
   <meta name="theme-color" content="#eef3f2">
   <title>Eight-Channel SiN WDM Demultiplexer | Yuanzhang Yang</title>
   <link rel="icon" type="image/svg+xml" href="mark.svg">
@@ -26,8 +26,7 @@
   <div class="detail-heading mzi-heading">
     <p class="eyebrow">Ongoing research · September 2026 – Present</p>
     <h1>Eight-Channel SiN WDM Demultiplexer</h1>
-    <p class="lede">I am adapting a published silicon demultiplexer to a 300 nm silicon nitride (SiN) platform. I retained the three-stage architecture and 3.2 nm channel spacing, then redesigned the couplers and delay arms for a shift from 1490 to 1550 nm.</p>
-    <p class="design-source"><a class="citation" href="https://doi.org/10.1364/OE.21.011652">Folkert Horst <em>et al.</em>, <em>Optics Express</em> 21(10), 11652–11658 (2013)</a></p>
+    <p class="lede">I designed an eight-channel WDM demultiplexer on a 300 nm silicon nitride (SiN) platform for a center wavelength of 1550 nm and a channel spacing of 3.2 nm.</p>
   </div>
   <article class="research-content sin-study">
     <h2>Coupling and splitting light</h2>
@@ -39,10 +38,10 @@
         <figcaption><strong>Grating coupler (GC).</strong> I designed the fiber input with a 1290 nm pitch, 50% fill factor, and 20° incidence angle. <a href="grating_couplers.html#silicon-nitride-grating-coupler">Parameter sweeps</a></figcaption>
       </figure>
       <figure id="dc">
-        <a class="figure-link" href="assets/sin-wdm/splitter.png">
-          <img src="assets/sin-wdm/splitter.png" width="2728" height="638" alt="Simulated field in a balanced SiN directional coupler at 1550 nm.">
+        <a class="figure-link" href="assets/sin-wdm/dc-balanced.png">
+          <img src="assets/sin-wdm/dc-balanced.png" width="2080" height="544" alt="Simulated field in a balanced SiN directional coupler at 1550 nm.">
         </a>
-        <figcaption><strong>Directional coupler (DC).</strong> I simulated five splitting ratios for the filter stages. The 50:50 design shown here gives a 50.02% cross-port share. <a href="directional_coupler.html">Coupler simulations</a></figcaption>
+        <figcaption><strong>Directional coupler (DC).</strong> With a 500 nm gap and a 45.8 µm coupling length, the simulated cross-port share was 49.93% at 1550 nm. <a href="assets/sin-wdm/dc-five-ratios.png">All five ratios</a> · <a href="directional_coupler.html">Earlier simulations</a></figcaption>
       </figure>
     </div>
 
@@ -85,17 +84,81 @@
     </section>
     <section id="circuit" class="sin-circuit">
       <div>
-        <h2>From one input to eight outputs</h2>
-        <p>I connected seven MZI filters in a three-stage layout. The first stage separates odd and even channels. The next two divide each group into pairs and then individual wavelengths.</p>
-        <p>The three stages target FSRs of 6.4, 12.8, and 25.6 nm.</p>
-        <p><strong>Project status.</strong> GC, DC, and MZI simulations are complete. Circuit layout, tape-out, and testing are in progress.</p>
+        <h2>One input, eight outputs</h2>
+        <p>I connected seven MZI filters in a three-stage tree using Python and gdsfactory. The first stage separates odd and even channels. The next two divide each group into pairs and then individual wavelengths.</p>
+        <p>Each split doubles the spacing between wavelengths in the same branch. The target FSRs are 6.4, 12.8, and 25.6 nm, giving base arm-length differences of 194, 97, and 48.5 µm.</p>
+        <p>I verified the dimensions, connections, and port order in KLayout. The next step is to check all eight transmission spectra for passband flatness, insertion loss, and crosstalk.</p>
+        <p class="design-source">Architecture reference · <a class="citation" href="https://doi.org/10.1364/OE.21.011652">Horst <em>et al.</em>, <em>Optics Express</em> (2013)</a>.</p>
       </div>
       <figure>
-        <a class="figure-link" href="assets/covers/sin-wdm-layout.png">
-          <img src="assets/covers/sin-wdm-layout.png" width="816" height="616" loading="lazy" alt="WDM layout showing a three-stage tree of interferometers between one input and eight outputs.">
+        <a class="figure-link" href="assets/sin-wdm/eight-channel-layout.png">
+          <img src="assets/sin-wdm/eight-channel-layout.png" width="4160" height="3020" loading="lazy" decoding="async" alt="Complete SiN layout. The eight output gratings run from top to bottom in the order CH1, CH5, CH7, CH3, CH2, CH6, CH8, CH4.">
         </a>
-        <figcaption>WDM layout in progress. Scale bar, 0.4 mm.</figcaption>
+        <figcaption><strong>Complete GDS layout.</strong> The 3725.5 × 2494 µm layout contains 18 directional couplers, 11 pairs of delay arms, and nine gratings. The output pitch is 350 µm.</figcaption>
       </figure>
+    </section>
+    <div class="sin-comparison sin-phase">
+      <figure>
+        <a class="figure-link" href="assets/sin-wdm/third-order.png">
+          <img src="assets/sin-wdm/third-order.png" width="3380" height="2168" loading="lazy" decoding="async" alt="Four couplers and three delay sections in the input filter. The last lower arm includes an extra 0.5 µm.">
+        </a>
+        <figcaption><strong>Third-order input filter.</strong> The three arm-length differences (upper minus lower) are +194.0, −388.0, and −388.5 µm.</figcaption>
+      </figure>
+      <div>
+        <h3>Phase compensation</h3>
+        <p>The last delay section needs an extra π phase shift. At 1550 nm, half a guided wavelength is 0.482 µm. I rounded that to 0.5 µm and added 0.25 µm to each vertical section of the lower arm, keeping the bend radius at 80 µm.</p>
+        <p>The added length corresponds to an estimated phase shift of 1.04π.</p>
+      </div>
+    </div>
+
+    <section id="measurements" class="sin-measurements">
+      <h2>Device measurements at 2&nbsp;µm</h2>
+      <p>In a separate experiment, I measured a grating pair and a microring resonator near 2 µm. I aligned the fibers under a microscope and recorded the transmitted power as I swept the wavelength.</p>
+      <figure class="sin-bench">
+        <div class="sin-photos">
+          <a class="figure-link" href="assets/sin-wdm/chip-stage.jpg"><img src="assets/sin-wdm/chip-stage.jpg" width="1440" height="1080" loading="lazy" decoding="async" alt="Two optical fibers positioned above the chip on the test stage."></a>
+          <a class="figure-link" href="assets/sin-wdm/fiber-alignment.jpg"><img src="assets/sin-wdm/fiber-alignment.jpg" width="1440" height="1080" loading="lazy" decoding="async" alt="Side view of the two fiber tips aligned above the grating couplers."></a>
+          <a class="figure-link" href="assets/sin-wdm/ring-alignment.jpg"><img src="assets/sin-wdm/ring-alignment.jpg" width="1440" height="1080" loading="lazy" decoding="async" alt="Top view of the racetrack resonator between the two fiber probes."></a>
+        </div>
+        <figcaption><strong>Fiber alignment.</strong> I used the side view to set the fiber height above the gratings and the top view to position the fibers over the correct ports.</figcaption>
+      </figure>
+      <div class="sin-pair">
+        <figure>
+          <a class="figure-link" href="assets/sin-wdm/grating-pair.png">
+            <img src="assets/sin-wdm/grating-pair.png" width="3600" height="2310" loading="lazy" decoding="async" alt="Measured grating-pair transmission peaks at −15.70 dB at 2012 nm. The 3 dB points are 1988.58 and 2036.27 nm.">
+          </a>
+          <figcaption><strong>Grating pair.</strong> The link had a minimum insertion loss of 15.70&nbsp;dB at 2012&nbsp;nm and a 3&nbsp;dB bandwidth of 47.7&nbsp;nm. If the gratings are identical and other losses are negligible, each grating accounts for about 7.85&nbsp;dB.</figcaption>
+        </figure>
+        <figure>
+          <a class="figure-link" href="assets/sin-wdm/ring-fit-1.png">
+            <img src="assets/sin-wdm/ring-fit-1.png" width="3600" height="2310" loading="lazy" decoding="async" alt="Lorentzian fit to the resonance at 2000.5760 nm with an 8.75 pm linewidth and a loaded Q of 228,627.">
+          </a>
+          <figcaption><strong>Microring.</strong> Ten dips in the coarse scan gave a mean FSR of 1.9215 nm. I fitted three resonances in the fine scan with Lorentzian curves and obtained a mean loaded Q of 2.12 × 10⁵. The plot shows the fit at 2000.576&nbsp;nm.</figcaption>
+        </figure>
+      </div>
+      <details class="wdm-layouts">
+        <summary>Microring spectra and all three resonance fits</summary>
+        <div class="sin-pair">
+          <figure>
+            <a class="figure-link" href="assets/sin-wdm/ring-coarse.png"><img src="assets/sin-wdm/ring-coarse.png" width="3600" height="2310" loading="lazy" decoding="async" alt="Coarse scan with ten resonance dips near 1990 to 2010 nm."></a>
+            <figcaption><strong>Coarse scan.</strong> I averaged the nine intervals between neighboring dips to obtain the FSR.</figcaption>
+          </figure>
+          <figure>
+            <a class="figure-link" href="assets/sin-wdm/ring-fine.png"><img src="assets/sin-wdm/ring-fine.png" width="3600" height="2310" loading="lazy" decoding="async" alt="Fine scan showing three resonances from 2000 to 2005.1 nm."></a>
+            <figcaption><strong>Fine scan.</strong> A 0.2125 pm wavelength step resolved the linewidths. I calculated loaded Q by dividing each center wavelength by its full width at half maximum.</figcaption>
+          </figure>
+        </div>
+        <div class="table-wrap">
+          <table aria-label="Microring Lorentzian fits">
+            <thead><tr><th scope="col">Fit center</th><th scope="col">Linewidth</th><th scope="col">Loaded Q</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="assets/sin-wdm/ring-fit-1.png">2000.5760 nm</a></th><td>8.75 pm</td><td>228,627</td></tr>
+              <tr><th scope="row"><a href="assets/sin-wdm/ring-fit-2.png">2002.4911 nm</a></th><td>11.07 pm</td><td>180,921</td></tr>
+              <tr><th scope="row"><a href="assets/sin-wdm/ring-fit-3.png">2004.4412 nm</a></th><td>8.85 pm</td><td>226,548</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
     </section>
   </article>
   <nav class="next" aria-label="Project navigation"><a href="index.html#integrated">Integrated Photonics</a><a href="index.html#crystals">Next section <strong>Photonic Crystals</strong></a></nav>
